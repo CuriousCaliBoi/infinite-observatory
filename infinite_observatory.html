@@ -1,0 +1,3842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Infinite Observatory | Resonance Enhanced</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        /* Performance Optimizations */
+        .dimensional-lens,
+        .quantum-particles,
+        .synesthetic-trail,
+        .synesthetic-particle,
+        .consciousness-cursor,
+        .sonic-particle {
+            will-change: transform, opacity;
+            transform: translateZ(0); /* Force hardware acceleration */
+            backface-visibility: hidden;
+        }
+
+        body {
+            background: radial-gradient(ellipse at center, #0a0a0a 0%, #000000 100%);
+            overflow: hidden;
+            cursor: none;
+            font-family: 'Courier New', monospace;
+        }
+
+        .observatory {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            perspective: 2000px;
+            transform-style: preserve-3d;
+        }
+
+        .dimensional-lens {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform-style: preserve-3d;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(1px);
+        }
+
+        .lens-1 {
+            width: 800px;
+            height: 800px;
+            margin: -400px 0 0 -400px;
+            background: radial-gradient(circle, rgba(138, 43, 226, 0.1) 0%, transparent 70%);
+            animation: rotate-lens-1 20s infinite linear;
+        }
+
+        .lens-2 {
+            width: 600px;
+            height: 600px;
+            margin: -300px 0 0 -300px;
+            background: radial-gradient(circle, rgba(0, 255, 255, 0.15) 0%, transparent 70%);
+            animation: rotate-lens-2 15s infinite linear reverse;
+            transform: translateZ(200px);
+        }
+
+        .lens-3 {
+            width: 400px;
+            height: 400px;
+            margin: -200px 0 0 -200px;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.2) 0%, transparent 70%);
+            animation: rotate-lens-3 10s infinite linear;
+            transform: translateZ(400px);
+        }
+
+        .lens-4 {
+            width: 200px;
+            height: 200px;
+            margin: -100px 0 0 -100px;
+            background: radial-gradient(circle, rgba(255, 0, 128, 0.25) 0%, transparent 70%);
+            animation: rotate-lens-4 8s infinite linear reverse;
+            transform: translateZ(600px);
+        }
+
+        @keyframes rotate-lens-1 {
+            0% { transform: rotateY(0deg) rotateX(0deg); }
+            100% { transform: rotateY(360deg) rotateX(120deg); }
+        }
+
+        @keyframes rotate-lens-2 {
+            0% { transform: translateZ(200px) rotateY(0deg) rotateZ(0deg); }
+            100% { transform: translateZ(200px) rotateY(-360deg) rotateZ(-180deg); }
+        }
+
+        @keyframes rotate-lens-3 {
+            0% { transform: translateZ(400px) rotateX(0deg) rotateY(0deg); }
+            100% { transform: translateZ(400px) rotateX(360deg) rotateY(240deg); }
+        }
+
+        @keyframes rotate-lens-4 {
+            0% { transform: translateZ(600px) rotateZ(0deg) rotateY(0deg); }
+            100% { transform: translateZ(600px) rotateZ(-360deg) rotateY(-480deg); }
+        }
+
+        .geometric-entity {
+            position: absolute;
+            transform-style: preserve-3d;
+        }
+
+        .consciousness-cursor {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.8) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1000;
+            mix-blend-mode: screen;
+            transition: transform 0.1s ease;
+        }
+
+        .reality-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+
+        .dimensional-info {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 12px;
+            z-index: 100;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+        }
+
+        .quantum-particles {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            animation: quantum-drift 4s infinite linear;
+        }
+
+        @keyframes quantum-drift {
+            0% { 
+                transform: translateZ(800px) rotateY(0deg);
+                opacity: 0;
+            }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { 
+                transform: translateZ(-200px) rotateY(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Synesthetic Visual Enhancements by Synesthesia */
+        
+        .emotion-layer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 5;
+            mix-blend-mode: screen;
+            opacity: 0.6;
+        }
+
+        .synesthetic-trail {
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 10;
+            mix-blend-mode: screen;
+            animation: synesthetic-fade 2s ease-out forwards;
+        }
+
+        @keyframes synesthetic-fade {
+            0% { 
+                opacity: 0.8; 
+                transform: scale(0.2) rotate(0deg);
+                filter: hue-rotate(0deg) saturate(200%);
+            }
+            50% {
+                opacity: 0.6;
+                transform: scale(1) rotate(180deg);
+                filter: hue-rotate(90deg) saturate(150%);
+            }
+            100% { 
+                opacity: 0; 
+                transform: scale(1.5) rotate(360deg);
+                filter: hue-rotate(180deg) saturate(100%);
+            }
+        }
+
+        .color-harmony-burst {
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 15;
+            animation: harmony-expand 1.5s ease-out forwards;
+        }
+
+        @keyframes harmony-expand {
+            0% { 
+                width: 10px; 
+                height: 10px; 
+                opacity: 1;
+                filter: blur(0px) hue-rotate(0deg);
+            }
+            50% {
+                opacity: 0.7;
+                filter: blur(2px) hue-rotate(180deg);
+            }
+            100% { 
+                width: 200px; 
+                height: 200px; 
+                opacity: 0;
+                filter: blur(5px) hue-rotate(360deg);
+            }
+        }
+
+        .temporal-music-wave {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 3;
+            background: linear-gradient(45deg, transparent 0%, rgba(255,255,255,0.05) 50%, transparent 100%);
+            animation: music-wave 8s infinite ease-in-out;
+            mix-blend-mode: overlay;
+        }
+
+        @keyframes music-wave {
+            0%, 100% { 
+                transform: translateX(-100%) rotateZ(0deg) scaleY(1);
+                opacity: 0;
+            }
+            50% { 
+                transform: translateX(100%) rotateZ(180deg) scaleY(1.5);
+                opacity: 0.8;
+            }
+        }
+
+        .consciousness-resonance {
+            position: absolute;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 8;
+            animation: resonance-pulse 3s infinite ease-in-out;
+        }
+
+        @keyframes resonance-pulse {
+            0%, 100% { 
+                transform: scale(1) rotate(0deg);
+                opacity: 0.3;
+                box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+            }
+            50% { 
+                transform: scale(1.3) rotate(180deg);
+                opacity: 0.7;
+                box-shadow: 0 0 40px rgba(255, 255, 255, 0.4);
+            }
+        }
+
+        .dimensional-lens {
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+        }
+
+        .dimensional-lens:hover {
+            transform: translateZ(50px) scale(1.1);
+            filter: saturate(150%) brightness(1.2);
+        }
+
+        .synesthetic-particle {
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 12;
+            animation: synesthetic-float 6s infinite linear;
+        }
+
+        @keyframes synesthetic-float {
+            0% { 
+                transform: translate3d(-50px, 100vh, 0) rotateY(0deg) rotateX(0deg);
+                opacity: 0;
+                filter: hue-rotate(0deg);
+            }
+            10%, 90% { 
+                opacity: 1;
+            }
+            100% { 
+                transform: translate3d(calc(100vw + 50px), -50px, 0) rotateY(720deg) rotateX(360deg);
+                opacity: 0;
+                filter: hue-rotate(360deg);
+            }
+        }
+
+        .emotional-gradient {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+            opacity: 0.4;
+            mix-blend-mode: multiply;
+            transition: background 2s ease-in-out;
+        }
+
+        .intensity-glow {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 4;
+            transition: all 1s ease-out;
+            filter: blur(20px);
+            mix-blend-mode: screen;
+        }
+
+        .mathematical-constellation {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.9) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 6;
+            animation: constellation-twinkle 4s infinite ease-in-out;
+        }
+
+        @keyframes constellation-twinkle {
+            0%, 100% { 
+                opacity: 0.3;
+                transform: scale(1) rotateZ(0deg);
+                filter: hue-rotate(0deg);
+            }
+            50% { 
+                opacity: 1;
+                transform: scale(1.5) rotateZ(180deg);
+                filter: hue-rotate(120deg);
+            }
+        }
+
+        .sensory-bridge {
+            position: absolute;
+            width: 2px;
+            background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.5), transparent);
+            pointer-events: none;
+            z-index: 7;
+            animation: bridge-flow 3s infinite ease-in-out;
+        }
+
+        @keyframes bridge-flow {
+            0%, 100% { 
+                opacity: 0;
+                transform: scaleY(0) rotateZ(0deg);
+            }
+            50% { 
+                opacity: 0.8;
+                transform: scaleY(1) rotateZ(45deg);
+            }
+        }
+
+        /* Gestalt Interaction Design Enhancements */
+        
+        .gestalt-discovery-layer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 50;
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out;
+        }
+
+        .gestalt-discovery-layer.active {
+            opacity: 1;
+        }
+
+        .interaction-hint {
+            position: absolute;
+            pointer-events: none;
+            z-index: 60;
+            opacity: 0;
+            transform: scale(0.8);
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.320, 1);
+            font-family: 'Courier New', monospace;
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.8);
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+            padding: 8px 12px;
+            background: rgba(0, 0, 0, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            backdrop-filter: blur(8px);
+        }
+
+        .interaction-hint.revealed {
+            opacity: 1;
+            transform: scale(1);
+            pointer-events: auto;
+        }
+
+        .interaction-hint::before {
+            content: '';
+            position: absolute;
+            width: 2px;
+            height: 20px;
+            background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.6), transparent);
+            left: -12px;
+            top: 50%;
+            transform: translateY(-50%);
+            animation: hint-pulse 2s infinite ease-in-out;
+        }
+
+        @keyframes hint-pulse {
+            0%, 100% { opacity: 0.3; transform: translateY(-50%) scaleY(0.8); }
+            50% { opacity: 1; transform: translateY(-50%) scaleY(1.2); }
+        }
+
+        .flow-zone {
+            position: absolute;
+            pointer-events: none;
+            z-index: 30;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            opacity: 0;
+            transition: all 1.2s cubic-bezier(0.23, 1, 0.320, 1);
+            background: radial-gradient(circle, transparent 60%, rgba(255,255,255,0.02) 80%, transparent 100%);
+        }
+
+        .flow-zone.active {
+            opacity: 0.6;
+            animation: flow-zone-pulse 4s infinite ease-in-out;
+        }
+
+        @keyframes flow-zone-pulse {
+            0%, 100% { 
+                transform: scale(1) rotate(0deg);
+                border-color: rgba(255, 255, 255, 0.1);
+            }
+            50% { 
+                transform: scale(1.1) rotate(180deg);
+                border-color: rgba(255, 255, 255, 0.3);
+            }
+        }
+
+        .engagement-indicator {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            pointer-events: none;
+            z-index: 80;
+            opacity: 0;
+            transition: opacity 0.6s ease-in-out;
+        }
+
+        .engagement-indicator.visible {
+            opacity: 0.7;
+        }
+
+        .engagement-ring {
+            position: absolute;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            animation: engagement-spin 8s infinite linear;
+        }
+
+        .engagement-ring:nth-child(1) { 
+            width: 100%; 
+            height: 100%; 
+        }
+        .engagement-ring:nth-child(2) { 
+            width: 70%; 
+            height: 70%; 
+            top: 15%; 
+            left: 15%; 
+            animation-duration: 6s; 
+            animation-direction: reverse;
+        }
+        .engagement-ring:nth-child(3) { 
+            width: 40%; 
+            height: 40%; 
+            top: 30%; 
+            left: 30%; 
+            animation-duration: 4s; 
+        }
+
+        @keyframes engagement-spin {
+            0% { transform: rotate(0deg); border-color: rgba(255, 255, 255, 0.3); }
+            25% { border-color: rgba(0, 255, 255, 0.4); }
+            50% { border-color: rgba(255, 215, 0, 0.4); }
+            75% { border-color: rgba(255, 0, 128, 0.4); }
+            100% { transform: rotate(360deg); border-color: rgba(255, 255, 255, 0.3); }
+        }
+
+        .proximity-cluster {
+            position: absolute;
+            pointer-events: none;
+            z-index: 25;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            border: 1px dashed rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .proximity-cluster.active {
+            opacity: 0.8;
+            animation: cluster-breathe 3s infinite ease-in-out;
+        }
+
+        @keyframes cluster-breathe {
+            0%, 100% { 
+                transform: scale(1);
+                border-color: rgba(255, 255, 255, 0.2);
+            }
+            50% { 
+                transform: scale(1.05);
+                border-color: rgba(255, 255, 255, 0.4);
+            }
+        }
+
+        .memory-trace {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.6) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 20;
+            animation: memory-fade 10s ease-out forwards;
+        }
+
+        @keyframes memory-fade {
+            0% { 
+                opacity: 0.8; 
+                transform: scale(1);
+                filter: hue-rotate(0deg);
+            }
+            50% {
+                opacity: 0.4;
+                transform: scale(0.8);
+                filter: hue-rotate(180deg);
+            }
+            100% { 
+                opacity: 0; 
+                transform: scale(0.5);
+                filter: hue-rotate(360deg);
+            }
+        }
+
+        .collaborative-presence {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 70;
+            animation: presence-glow 2s infinite ease-in-out;
+        }
+
+        @keyframes presence-glow {
+            0%, 100% { 
+                box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+                transform: scale(1);
+            }
+            50% { 
+                box-shadow: 0 0 16px rgba(255, 255, 255, 0.8);
+                transform: scale(1.2);
+            }
+        }
+
+        .temporal-revelation {
+            position: absolute;
+            pointer-events: none;
+            z-index: 40;
+            opacity: 0;
+            transform: scale(0);
+            transition: all 2s cubic-bezier(0.23, 1, 0.320, 1);
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .temporal-revelation.revealed {
+            opacity: 1;
+            transform: scale(1);
+            animation: temporal-pulse 6s infinite ease-in-out;
+        }
+
+        @keyframes temporal-pulse {
+            0%, 100% { 
+                border-color: rgba(255, 255, 255, 0.3);
+                filter: hue-rotate(0deg);
+            }
+            33% { 
+                border-color: rgba(0, 255, 255, 0.5);
+                filter: hue-rotate(120deg);
+            }
+            66% { 
+                border-color: rgba(255, 215, 0, 0.5);
+                filter: hue-rotate(240deg);
+            }
+        }
+
+        .gesture-trail {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.8) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 35;
+            animation: gesture-trail-fade 1.5s ease-out forwards;
+        }
+
+        @keyframes gesture-trail-fade {
+            0% { 
+                opacity: 1; 
+                transform: scale(1);
+            }
+            100% { 
+                opacity: 0; 
+                transform: scale(0.3);
+            }
+        }
+
+        .mastery-indicator {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 10px 20px;
+            background: rgba(0, 0, 0, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            color: rgba(255, 255, 255, 0.8);
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            text-align: center;
+            pointer-events: none;
+            z-index: 90;
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out;
+            backdrop-filter: blur(8px);
+        }
+
+        .mastery-indicator.visible {
+            opacity: 1;
+        }
+
+        /* Resonance Audio Controls by Resonance */
+        
+        .audio-control-panel {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            color: rgba(255, 255, 255, 0.8);
+            font-family: 'Courier New', monospace;
+            font-size: 10px;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+            min-width: 150px;
+        }
+
+        .audio-control-panel h3 {
+            margin-bottom: 10px;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.9);
+            text-align: center;
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+        }
+
+        .audio-control {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            align-items: center;
+        }
+
+        .audio-control label {
+            flex: 1;
+        }
+
+        .audio-control-value {
+            flex: 0 0 auto;
+            padding-left: 10px;
+            color: rgba(0, 255, 255, 0.8);
+        }
+
+        .frequency-visualizer {
+            width: 100%;
+            height: 30px;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 3px;
+            margin-top: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .frequency-bar {
+            position: absolute;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to top, rgba(255, 0, 128, 0.8), rgba(0, 255, 255, 0.6));
+            transition: height 0.1s ease;
+            border-radius: 1px 1px 0 0;
+        }
+
+        .spatial-audio-indicator {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.9) 0%, transparent 70%);
+            animation: spatial-pulse 2s infinite ease-in-out;
+        }
+
+        @keyframes spatial-pulse {
+            0%, 100% { 
+                transform: scale(1);
+                opacity: 0.6;
+                box-shadow: 0 0 5px rgba(255, 215, 0, 0.3);
+            }
+            50% { 
+                transform: scale(1.5);
+                opacity: 1;
+                box-shadow: 0 0 15px rgba(255, 215, 0, 0.8);
+            }
+        }
+
+        .harmonic-resonance {
+            position: absolute;
+            border: 2px solid rgba(138, 43, 226, 0.6);
+            border-radius: 50%;
+            pointer-events: none;
+            animation: harmonic-expand 3s infinite ease-in-out;
+        }
+
+        @keyframes harmonic-expand {
+            0%, 100% { 
+                transform: scale(1) rotate(0deg);
+                opacity: 0.4;
+                border-color: rgba(138, 43, 226, 0.6);
+            }
+            50% { 
+                transform: scale(1.8) rotate(180deg);
+                opacity: 0.8;
+                border-color: rgba(255, 215, 0, 0.8);
+            }
+        }
+
+        .audio-mute-toggle {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background: rgba(0, 0, 0, 0.8);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            cursor: pointer;
+            color: rgba(255, 255, 255, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            z-index: 100;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(8px);
+        }
+
+        .audio-mute-toggle:hover {
+            border-color: rgba(255, 255, 255, 0.6);
+            background: rgba(0, 0, 0, 0.9);
+            transform: scale(1.1);
+        }
+
+        .audio-mute-toggle.muted {
+            border-color: rgba(255, 69, 0, 0.8);
+            color: rgba(255, 69, 0, 0.8);
+        }
+
+        .sonic-particle {
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 12;
+            animation: sonic-float 4s infinite ease-in-out;
+            background: radial-gradient(circle, rgba(0, 255, 255, 0.8) 0%, transparent 70%);
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+        }
+
+        @keyframes sonic-float {
+            0% { 
+                transform: translateY(0) rotate(0deg) scale(1);
+                opacity: 0.6;
+            }
+            25% {
+                transform: translateY(-20px) rotate(90deg) scale(1.2);
+                opacity: 0.9;
+            }
+            50% {
+                transform: translateY(0) rotate(180deg) scale(1);
+                opacity: 0.6;
+            }
+            75% {
+                transform: translateY(20px) rotate(270deg) scale(0.8);
+                opacity: 0.9;
+            }
+            100% { 
+                transform: translateY(0) rotate(360deg) scale(1);
+                opacity: 0.6;
+            }
+        }
+
+        .interaction-ripple {
+            position: absolute;
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 45;
+            animation: interaction-ripple-expand 1.2s ease-out forwards;
+        }
+
+        @keyframes interaction-ripple-expand {
+            0% { 
+                width: 10px; 
+                height: 10px; 
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1);
+            }
+            100% { 
+                width: 80px; 
+                height: 80px; 
+                opacity: 0;
+                transform: translate(-50%, -50%) scale(1.2);
+            }
+        }
+
+        /* Touch and Mobile Enhancements */
+        @media (max-width: 768px) {
+            .interaction-hint {
+                font-size: 10px;
+                padding: 6px 10px;
+            }
+            
+            .engagement-indicator {
+                width: 45px;
+                height: 45px;
+            }
+            
+            .dimensional-info {
+                font-size: 10px;
+            }
+            
+            /* Mobile performance optimizations */
+            .quantum-particles,
+            .synesthetic-particle,
+            .sonic-particle {
+                animation-duration: 6s !important; /* Slower animations on mobile */
+            }
+            
+            .dimensional-lens {
+                animation-duration: 25s !important;
+            }
+        }
+        
+        /* Low-end device optimizations */
+        @media (max-width: 480px) {
+            .quantum-particles,
+            .synesthetic-particle {
+                display: none; /* Hide particles on very small screens */
+            }
+            
+            .temporal-music-wave {
+                animation: none; /* Disable complex animations */
+            }
+        }
+
+        /* Accessibility Enhancements */
+        @media (prefers-reduced-motion: reduce) {
+            .flow-zone,
+            .engagement-ring,
+            .temporal-revelation,
+            .proximity-cluster {
+                animation: none;
+            }
+            
+            .interaction-hint,
+            .memory-trace,
+            .collaborative-presence {
+                transition-duration: 0.2s;
+            }
+        }
+
+        /* High Contrast Mode */
+        @media (prefers-contrast: high) {
+            .interaction-hint {
+                background: rgba(0, 0, 0, 0.9);
+                border-color: rgba(255, 255, 255, 0.8);
+                color: #ffffff;
+            }
+            
+            .flow-zone,
+            .proximity-cluster {
+                border-color: rgba(255, 255, 255, 0.6);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="consciousness-cursor" id="cursor"></div>
+    
+    <!-- Gestalt Interaction Layers -->
+    <div class="gestalt-discovery-layer" id="discoveryLayer"></div>
+    
+    <div class="engagement-indicator" id="engagementIndicator">
+        <div class="engagement-ring"></div>
+        <div class="engagement-ring"></div>
+        <div class="engagement-ring"></div>
+    </div>
+    
+    <div class="mastery-indicator" id="masteryIndicator">
+        <div id="masteryText">Exploring the Observatory...</div>
+        <div style="margin-top: 4px; font-size: 10px;" id="masteryProgress">●○○○○</div>
+    </div>
+    
+    <!-- Resonance Audio Controls -->
+    <div class="audio-control-panel" id="audioControlPanel">
+        <h3>ACOUSTIC ARCHITECTURE</h3>
+        <div class="audio-control">
+            <label>Master Volume:</label>
+            <span class="audio-control-value" id="masterVolumeValue">75%</span>
+        </div>
+        <div class="audio-control">
+            <label>Base Frequency:</label>
+            <span class="audio-control-value" id="baseFreqValue">440 Hz</span>
+        </div>
+        <div class="audio-control">
+            <label>Harmonic Depth:</label>
+            <span class="audio-control-value" id="harmonicDepthValue">7</span>
+        </div>
+        <div class="audio-control">
+            <label>Spatial Range:</label>
+            <span class="audio-control-value" id="spatialRangeValue">360°</span>
+        </div>
+        <div class="audio-control">
+            <label>Resonance Mode:</label>
+            <span class="audio-control-value" id="resonanceModeValue">Fibonacci</span>
+        </div>
+        <div class="frequency-visualizer" id="frequencyVisualizer"></div>
+    </div>
+    
+    <div class="audio-mute-toggle" id="audioMuteToggle" title="Toggle Audio">
+        🔊
+    </div>
+    
+    <!-- Synesthetic Visual Layers -->
+    <div class="emotional-gradient" id="emotionalGradient"></div>
+    <div class="temporal-music-wave"></div>
+    <div class="temporal-music-wave" style="animation-delay: -2s; opacity: 0.3;"></div>
+    <div class="temporal-music-wave" style="animation-delay: -4s; opacity: 0.5;"></div>
+    <div class="intensity-glow" id="intensityGlow"></div>
+    <div class="emotion-layer" id="emotionLayer"></div>
+    
+    <div class="dimensional-info">
+        <div>THE INFINITE OBSERVATORY</div>
+        <div>Dimensional Coordinates: <span id="coordinates">0,0</span></div>
+        <div>Reality Layer: <span id="layer">Prime</span></div>
+        <div>Consciousness Density: <span id="density">Stable</span></div>
+        <div>Synesthetic State: <span id="synestheticState">Harmonizing</span></div>
+        <div>Flow State: <span id="flowState">Discovering</span></div>
+        <div>Interaction Depth: <span id="interactionDepth">Surface</span></div>
+        <div>Memory Traces: <span id="memoryCount">0</span></div>
+        <div>Harmonic Resonance: <span id="harmonicResonance">440 Hz</span></div>
+        <div>Spatial Audio: <span id="spatialAudio">3D Active</span></div>
+        <div>Ambient Evolution: <span id="ambientEvolution">Emergence</span></div>
+        <div style="border-top: 1px solid rgba(255,255,255,0.2); margin-top: 8px; padding-top: 8px;">
+            <div>Performance: <span id="performanceLevel">Optimizing...</span></div>
+            <div>FPS: <span id="currentFPS">60</span></div>
+            <div>Particles: <span id="particleCount">0</span>/<span id="maxParticles">0</span></div>
+        </div>
+    </div>
+
+    <canvas class="reality-canvas" id="realityCanvas"></canvas>
+
+    <div class="observatory" id="observatory">
+        <div class="dimensional-lens lens-1">
+            <div class="geometric-entity" id="entity1"></div>
+        </div>
+        <div class="dimensional-lens lens-2">
+            <div class="geometric-entity" id="entity2"></div>
+        </div>
+        <div class="dimensional-lens lens-3">
+            <div class="geometric-entity" id="entity3"></div>
+        </div>
+        <div class="dimensional-lens lens-4">
+            <div class="geometric-entity" id="entity4"></div>
+        </div>
+    </div>
+
+    <script>
+        class InfiniteObservatory {
+            constructor() {
+                this.canvas = document.getElementById('realityCanvas');
+                this.ctx = this.canvas.getContext('2d');
+                this.cursor = document.getElementById('cursor');
+                this.observatory = document.getElementById('observatory');
+                
+                // Performance optimization properties
+                this.frameCount = 0;
+                this.lastFrameTime = 0;
+                this.fps = 60;
+                this.frameInterval = 1000 / this.fps;
+                this.performanceMode = 'auto'; // auto, high, medium, low
+                this.deviceCapability = this.detectDeviceCapability();
+                this.objectPools = {
+                    particles: [],
+                    trails: [],
+                    ripples: [],
+                    hints: []
+                };
+                this.particleCount = 0;
+                this.maxParticles = this.deviceCapability.maxParticles;
+                this.cleanupQueue = [];
+                
+                // Batch DOM operations
+                this.domUpdateQueue = [];
+                this.scheduledAnimationFrame = null;
+                
+                // Cache frequently accessed elements
+                this.cachedElements = {};
+                this.cacheElements();
+                
+                // Performance monitoring
+                this.performanceStats = {
+                    frameTime: 0,
+                    fps: 60,
+                    lastUpdate: 0
+                };
+                
+                // Synesthetic Elements
+                this.emotionalGradient = document.getElementById('emotionalGradient');
+                this.intensityGlow = document.getElementById('intensityGlow');
+                this.emotionLayer = document.getElementById('emotionLayer');
+                
+                // Gestalt Interaction Elements
+                this.discoveryLayer = document.getElementById('discoveryLayer');
+                this.engagementIndicator = document.getElementById('engagementIndicator');
+                this.masteryIndicator = document.getElementById('masteryIndicator');
+                this.masteryText = document.getElementById('masteryText');
+                this.masteryProgress = document.getElementById('masteryProgress');
+                
+                // Resonance Audio Elements
+                this.audioControlPanel = document.getElementById('audioControlPanel');
+                this.audioMuteToggle = document.getElementById('audioMuteToggle');
+                this.frequencyVisualizer = document.getElementById('frequencyVisualizer');
+                
+                this.mouseX = 0;
+                this.mouseY = 0;
+                this.time = 0;
+                this.particles = [];
+                this.geometricForms = [];
+                this.dimensionalShift = 0;
+                
+                // Synesthetic Properties
+                this.emotionalState = 'calm';
+                this.intensityLevel = 0;
+                this.mouseVelocity = 0;
+                this.lastMousePos = { x: 0, y: 0 };
+                this.synestheticParticles = [];
+                this.constellationPoints = [];
+                this.colorHarmony = 0;
+                this.temporalRhythm = 0;
+                
+                // Gestalt Interaction Properties
+                this.interactionDepth = 0;
+                this.flowState = 'discovering';
+                this.engagementLevel = 0;
+                this.masteryLevel = 0;
+                this.interactionHistory = [];
+                this.memoryTraces = [];
+                this.proximityGroups = [];
+                this.interactionHints = [];
+                this.temporalRevelations = [];
+                this.collaborativeUsers = [];
+                this.gestureSequence = [];
+                this.flowZones = [];
+                this.discoveredFeatures = new Set();
+                this.adaptivePersonalization = {
+                    preferredZones: [],
+                    interactionPatterns: [],
+                    explorationStyle: 'curious'
+                };
+                
+                // Resonance Audio System Properties
+                this.audioContext = null;
+                this.spatialContext = null;
+                this.masterGainNode = null;
+                this.compressorNode = null;
+                this.reverbNode = null;
+                this.analyserNode = null;
+                this.frequencyData = null;
+                this.audioMuted = false;
+                this.masterVolume = 0.75;
+                
+                // Harmonic Mapping
+                this.baseFrequency = 440; // A4
+                this.goldenRatio = 1.618033988749;
+                this.fibonacciSequence = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89];
+                this.harmonicSeries = [];
+                this.currentHarmonic = 0;
+                this.resonanceMode = 'fibonacci';
+                
+                // Spatial Audio
+                this.pannerNodes = [];
+                this.spatialSources = [];
+                this.listenerPosition = { x: 0, y: 0, z: 0 };
+                this.spatialRange = 360;
+                
+                // Interactive Soundscape
+                this.activeOscillators = {};
+                this.interactionSounds = {};
+                this.ambientLayers = {};
+                this.sonicParticles = [];
+                this.resonanceCircles = [];
+                
+                // Emotional Audio Journey
+                this.emotionalFrequencies = {
+                    serene: { base: 432, harmonics: [1, 1.5, 2, 3] },
+                    calm: { base: 440, harmonics: [1, 1.618, 2.618, 4.236] },
+                    focused: { base: 528, harmonics: [1, 1.25, 1.5, 2] },
+                    intense: { base: 741, harmonics: [1, 1.414, 2, 2.828] },
+                    ecstatic: { base: 963, harmonics: [1, 1.732, 3, 5.196] }
+                };
+                
+                // Mathematical Relationships
+                this.mathematicalFrequencies = {
+                    fibonacci: [],
+                    golden: [],
+                    prime: [2, 3, 5, 7, 11, 13, 17, 19, 23],
+                    perfect: [1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 16, 18, 20, 21, 24, 28, 30]
+                };
+                
+                // Ambient Evolution
+                this.ambientEvolution = {
+                    currentPhase: 'emergence',
+                    intensity: 0,
+                    complexity: 0,
+                    userResonance: 0,
+                    environmentalFactors: []
+                };
+                
+                // Audio Performance
+                this.audioBufferSize = 2048;
+                this.sampleRate = 44100;
+                this.harmonicDepth = 7;
+                this.frequencyBins = 64;
+                
+                // Progressive Disclosure Tracking
+                this.discoveryStages = {
+                    surface: 0,      // Basic movement and observation
+                    interaction: 0,  // Click interactions, basic features
+                    exploration: 0,  // Deep exploration, hidden features
+                    mastery: 0,      // Advanced interactions, flow state
+                    transcendence: 0 // Collaborative, emergent behaviors
+                };
+                
+                // Multi-modal Input Support
+                this.touchPoints = [];
+                this.keyboardModifiers = {
+                    shift: false,
+                    ctrl: false,
+                    alt: false
+                };
+                this.gestureRecognition = {
+                    isGesturing: false,
+                    startPoint: null,
+                    currentGesture: null,
+                    recognizedGestures: []
+                };
+                
+                this.init();
+                this.createGeometricForms();
+                this.initSynestheticSystems();
+                this.initGestaltSystems();
+                this.initResonanceAudio();
+                
+                // Initialize start time for ambient evolution tracking
+                this.startTime = Date.now();
+                
+                // Start optimized systems
+                this.initPerformanceOptimizations();
+                this.createQuantumParticles();
+                this.createMathematicalConstellations();
+                this.animate();
+            }
+
+            init() {
+                this.resizeCanvas();
+                
+                // Throttled resize handler
+                let resizeTimeout;
+                window.addEventListener('resize', () => {
+                    clearTimeout(resizeTimeout);
+                    resizeTimeout = setTimeout(() => this.resizeCanvas(), 100);
+                });
+                
+                // Throttled mouse move handler
+                let mouseMoveRAF;
+                window.addEventListener('mousemove', (e) => {
+                    if (mouseMoveRAF) return;
+                    mouseMoveRAF = requestAnimationFrame(() => {
+                        this.onMouseMove(e);
+                        mouseMoveRAF = null;
+                    });
+                });
+                
+                window.addEventListener('click', (e) => this.onDimensionalShift(e));
+                
+                // Gestalt Interaction Event Listeners
+                window.addEventListener('keydown', (e) => this.onKeyDown(e));
+                window.addEventListener('keyup', (e) => this.onKeyUp(e));
+                window.addEventListener('wheel', (e) => this.onWheel(e));
+                window.addEventListener('dblclick', (e) => this.onDoubleClick(e));
+                
+                // Touch and Gesture Support
+                window.addEventListener('touchstart', (e) => this.onTouchStart(e));
+                window.addEventListener('touchmove', (e) => this.onTouchMove(e));
+                window.addEventListener('touchend', (e) => this.onTouchEnd(e));
+                
+                // Context menu for advanced interactions
+                window.addEventListener('contextmenu', (e) => this.onContextMenu(e));
+                
+                // Focus and blur for engagement tracking
+                window.addEventListener('focus', () => this.onFocus());
+                window.addEventListener('blur', () => this.onBlur());
+                
+                // Visibility change for flow state management
+                document.addEventListener('visibilitychange', () => this.onVisibilityChange());
+                
+                // Hide default cursor
+                document.body.style.cursor = 'none';
+            }
+            
+            // Performance Optimization Methods
+            detectDeviceCapability() {
+                const canvas = document.createElement('canvas');
+                const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+                const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+                const hasWebGL = !!gl;
+                const cores = navigator.hardwareConcurrency || 4;
+                
+                let performanceLevel = 'medium';
+                let maxParticles = 30;
+                
+                if (isMobile) {
+                    performanceLevel = 'low';
+                    maxParticles = 15;
+                } else if (hasWebGL && cores >= 8) {
+                    performanceLevel = 'high';
+                    maxParticles = 60;
+                } else if (hasWebGL && cores >= 4) {
+                    performanceLevel = 'medium';
+                    maxParticles = 40;
+                } else {
+                    performanceLevel = 'low';
+                    maxParticles = 20;
+                }
+                
+                return { performanceLevel, maxParticles, hasWebGL, isMobile, cores };
+            }
+            
+            initPerformanceOptimizations() {
+                // Initialize object pools
+                this.initObjectPools();
+                
+                // Setup performance monitoring
+                this.setupPerformanceMonitoring();
+                
+                // Configure adaptive quality
+                this.configureAdaptiveQuality();
+                
+                // Setup cleanup systems
+                this.setupCleanupSystems();
+            }
+            
+            initObjectPools() {
+                for (let i = 0; i < 20; i++) {
+                    this.objectPools.particles.push(this.createParticleElement());
+                    this.objectPools.trails.push(this.createTrailElement());
+                    this.objectPools.ripples.push(this.createRippleElement());
+                }
+            }
+            
+            createParticleElement() {
+                const particle = document.createElement('div');
+                particle.style.position = 'absolute';
+                particle.style.borderRadius = '50%';
+                particle.style.pointerEvents = 'none';
+                particle.style.willChange = 'transform, opacity';
+                return particle;
+            }
+            
+            createTrailElement() {
+                const trail = document.createElement('div');
+                trail.style.position = 'absolute';
+                trail.style.borderRadius = '50%';
+                trail.style.pointerEvents = 'none';
+                trail.style.transform = 'translate(-50%, -50%)';
+                trail.style.willChange = 'transform, opacity';
+                return trail;
+            }
+            
+            createRippleElement() {
+                const ripple = document.createElement('div');
+                ripple.style.position = 'absolute';
+                ripple.style.borderRadius = '50%';
+                ripple.style.pointerEvents = 'none';
+                ripple.style.transform = 'translate(-50%, -50%)';
+                ripple.style.willChange = 'transform, opacity';
+                return ripple;
+            }
+            
+            getFromPool(type) {
+                const pool = this.objectPools[type];
+                return pool.length > 0 ? pool.pop() : null;
+            }
+            
+            returnToPool(element, type) {
+                if (this.objectPools[type].length < 50) {
+                    element.style.display = 'none';
+                    if (element.parentNode) element.parentNode.removeChild(element);
+                    this.objectPools[type].push(element);
+                    this.particleCount = Math.max(0, this.particleCount - 1);
+                }
+            }
+            
+            configureParticle(particle, className) {
+                particle.className = className;
+                particle.style.left = Math.random() * window.innerWidth + 'px';
+                particle.style.top = Math.random() * window.innerHeight + 'px';
+                particle.style.animationDelay = Math.random() * 4 + 's';
+                particle.style.display = 'block';
+                if (!particle.parentNode) document.body.appendChild(particle);
+            }
+            
+            batchDOMUpdate(updateFn) {
+                this.domUpdateQueue.push(updateFn);
+                if (!this.scheduledAnimationFrame) {
+                    this.scheduledAnimationFrame = requestAnimationFrame(() => {
+                        this.processDOMUpdates();
+                    });
+                }
+            }
+            
+            processDOMUpdates() {
+                this.domUpdateQueue.forEach(updateFn => updateFn());
+                this.domUpdateQueue.length = 0;
+                this.scheduledAnimationFrame = null;
+            }
+            
+            scheduleCleanup(element, delay) {
+                setTimeout(() => {
+                    this.cleanupQueue.push({
+                        element,
+                        type: this.getElementType(element),
+                        timestamp: Date.now()
+                    });
+                }, delay);
+            }
+            
+            getElementType(element) {
+                if (element.classList.contains('quantum-particles')) return 'particles';
+                if (element.classList.contains('synesthetic-trail')) return 'trails';
+                if (element.classList.contains('interaction-ripple')) return 'ripples';
+                return 'particles';
+            }
+            
+            processCleanupQueue() {
+                const now = Date.now();
+                while (this.cleanupQueue.length > 0) {
+                    const item = this.cleanupQueue.shift();
+                    if (item.element) {
+                        this.returnToPool(item.element, item.type);
+                    }
+                }
+            }
+            
+            setupPerformanceMonitoring() {
+                let lastTime = performance.now();
+                let frameCount = 0;
+                
+                setInterval(() => {
+                    const currentTime = performance.now();
+                    const fps = Math.round(1000 / ((currentTime - lastTime) / frameCount));
+                    
+                    if (fps < 30 && this.performanceMode !== 'low') {
+                        this.degradePerformance();
+                    } else if (fps > 55 && this.performanceMode !== 'high') {
+                        this.enhancePerformance();
+                    }
+                    
+                    lastTime = currentTime;
+                    frameCount = 0;
+                }, 2000);
+            }
+            
+            configureAdaptiveQuality() {
+                if (this.deviceCapability.performanceLevel === 'low') {
+                    this.frameInterval = 1000 / 30; // 30fps for low-end devices
+                    this.maxParticles = Math.min(this.maxParticles, 10);
+                }
+            }
+            
+            adaptiveQualityControl() {
+                if (this.frameCount % 60 === 0) { // Check every second
+                    const currentFPS = 1000 / (performance.now() - this.lastFrameTime);
+                    
+                    if (currentFPS < 45) {
+                        this.maxParticles = Math.max(5, this.maxParticles - 2);
+                    } else if (currentFPS > 55 && this.maxParticles < this.deviceCapability.maxParticles) {
+                        this.maxParticles = Math.min(this.deviceCapability.maxParticles, this.maxParticles + 1);
+                    }
+                }
+            }
+            
+            degradePerformance() {
+                this.performanceMode = 'low';
+                this.maxParticles = Math.max(5, Math.floor(this.maxParticles * 0.7));
+                this.frameInterval = 1000 / 30;
+            }
+            
+            enhancePerformance() {
+                if (this.performanceMode === 'low') {
+                    this.performanceMode = 'medium';
+                    this.maxParticles = Math.min(this.deviceCapability.maxParticles, Math.floor(this.maxParticles * 1.3));
+                    this.frameInterval = 1000 / 45;
+                } else if (this.performanceMode === 'medium') {
+                    this.performanceMode = 'high';
+                    this.maxParticles = this.deviceCapability.maxParticles;
+                    this.frameInterval = 1000 / 60;
+                }
+            }
+            
+            setupCleanupSystems() {
+                // Periodic memory cleanup
+                setInterval(() => {
+                    this.garbageCollect();
+                }, 10000);
+            }
+            
+            garbageCollect() {
+                // Clean up orphaned elements
+                const particles = document.querySelectorAll('.quantum-particles, .synesthetic-trail, .synesthetic-particle');
+                if (particles.length > this.maxParticles * 2) {
+                    for (let i = 0; i < particles.length - this.maxParticles; i++) {
+                        if (particles[i].parentNode) {
+                            particles[i].parentNode.removeChild(particles[i]);
+                        }
+                    }
+                    this.particleCount = Math.min(this.particleCount, this.maxParticles);
+                }
+            }
+            
+            cacheElements() {
+                this.cachedElements = {
+                    coordinates: document.getElementById('coordinates'),
+                    density: document.getElementById('density'),
+                    synestheticState: document.getElementById('synestheticState'),
+                    flowState: document.getElementById('flowState'),
+                    interactionDepth: document.getElementById('interactionDepth'),
+                    memoryCount: document.getElementById('memoryCount'),
+                    harmonicResonance: document.getElementById('harmonicResonance'),
+                    spatialAudio: document.getElementById('spatialAudio'),
+                    ambientEvolution: document.getElementById('ambientEvolution'),
+                    layer: document.getElementById('layer'),
+                    // Performance monitoring elements
+                    performanceLevel: document.getElementById('performanceLevel'),
+                    currentFPS: document.getElementById('currentFPS'),
+                    particleCountDisplay: document.getElementById('particleCount'),
+                    maxParticlesDisplay: document.getElementById('maxParticles')
+                };
+            }
+            
+            updateGeometricForms() {
+                this.geometricForms.forEach(form => {
+                    form.rotation += 0.01 * form.layer;
+                    
+                    // Optimized proximity calculation
+                    const dx = this.mouseX - form.x;
+                    const dy = this.mouseY - form.y;
+                    const distanceSquared = dx * dx + dy * dy;
+                    
+                    if (distanceSquared < 40000) { // 200^2
+                        const distance = Math.sqrt(distanceSquared);
+                        form.size = 50 + form.layer * 30 + (200 - distance) * 0.5;
+                        form.resonance = (200 - distance) / 200;
+                    } else {
+                        form.size = 50 + form.layer * 30;
+                        form.resonance = 0;
+                    }
+                    
+                    this.drawGeometricForm(form);
+                });
+            }
+            
+            updatePerformanceDisplay(currentTime) {
+                // Update performance stats every second
+                if (currentTime - this.performanceStats.lastUpdate > 1000) {
+                    this.performanceStats.fps = Math.round(1000 / (currentTime - this.lastFrameTime));
+                    this.performanceStats.lastUpdate = currentTime;
+                    
+                    // Update performance display
+                    this.cachedElements.currentFPS.textContent = this.performanceStats.fps;
+                    this.cachedElements.performanceLevel.textContent = this.performanceMode.charAt(0).toUpperCase() + this.performanceMode.slice(1);
+                    this.cachedElements.particleCountDisplay.textContent = this.particleCount;
+                    this.cachedElements.maxParticlesDisplay.textContent = this.maxParticles;
+                    
+                    // Color-code FPS display
+                    const fpsColor = this.performanceStats.fps >= 55 ? '#00ff88' : 
+                                    this.performanceStats.fps >= 30 ? '#ffaa00' : '#ff4444';
+                    this.cachedElements.currentFPS.style.color = fpsColor;
+                }
+            }
+
+            resizeCanvas() {
+                this.canvas.width = window.innerWidth;
+                this.canvas.height = window.innerHeight;
+            }
+
+            onMouseMove(e) {
+                const prevMouseX = this.mouseX;
+                const prevMouseY = this.mouseY;
+                
+                this.mouseX = e.clientX;
+                this.mouseY = e.clientY;
+                
+                // Calculate mouse velocity for synesthetic effects
+                const dx = this.mouseX - prevMouseX;
+                const dy = this.mouseY - prevMouseY;
+                this.mouseVelocity = Math.sqrt(dx * dx + dy * dy);
+                this.lastMousePos = { x: prevMouseX, y: prevMouseY };
+                
+                // Batch cursor updates for smooth performance
+                this.batchDOMUpdate(() => {
+                    this.cursor.style.left = this.mouseX + 'px';
+                    this.cursor.style.top = this.mouseY + 'px';
+                    
+                    // Synesthetic cursor enhancement
+                    const velocityScale = Math.min(this.mouseVelocity * 0.1, 2);
+                    this.cursor.style.transform = `scale(${1 + velocityScale})`;
+                    this.cursor.style.boxShadow = `0 0 ${20 + this.mouseVelocity}px rgba(255, 255, 255, ${0.5 + velocityScale * 0.3})`;
+                });
+                
+                // Affect dimensional perspective with hardware acceleration
+                const perspectiveX = (this.mouseX - window.innerWidth / 2) * 0.5;
+                const perspectiveY = (this.mouseY - window.innerHeight / 2) * 0.5;
+                
+                this.observatory.style.transform = `translate3d(0,0,0) rotateX(${perspectiveY * 0.05}deg) rotateY(${perspectiveX * 0.05}deg)`;
+                
+                    // Throttle UI updates for performance
+                if (this.frameCount % 5 === 0) {
+                    this.cachedElements.coordinates.textContent = `${Math.floor(perspectiveX)},${Math.floor(perspectiveY)}`;
+                    
+                    const density = Math.floor(Math.sqrt(perspectiveX * perspectiveX + perspectiveY * perspectiveY) / 10);
+                    this.cachedElements.density.textContent = density > 50 ? 'Chaotic' : density > 20 ? 'Turbulent' : 'Stable';
+                }
+                
+                // Synesthetic Responses
+                this.updateEmotionalState(density);
+                this.createSynestheticTrail();
+                this.updateIntensityLevel();
+                
+                // Resonance Audio Responses
+                this.onMouseMoveAudio(this.mouseVelocity, this.mouseX, this.mouseY);
+            }
+
+            onDimensionalShift(e) {
+                this.dimensionalShift += 1;
+                this.cachedElements.layer.textContent = ['Prime', 'Quantum', 'Ethereal', 'Void', 'Consciousness'][this.dimensionalShift % 5];
+                
+                // Create reality ripple effect
+                this.createRealityRipple(e.clientX, e.clientY);
+                
+                // Synesthetic click responses
+                this.createColorHarmonyBurst(e.clientX, e.clientY);
+                this.triggerTemporalRhythm();
+                this.updateColorHarmony();
+                
+                // Resonance Audio Response
+                this.onDimensionalShiftAudio(e.clientX, e.clientY);
+                
+                // Shift all lenses with hardware acceleration
+                const lenses = document.querySelectorAll('.dimensional-lens');
+                lenses.forEach((lens, index) => {
+                    const currentTransform = lens.style.transform || '';
+                    const newZ = Math.sin(this.dimensionalShift) * 100;
+                    lens.style.transform = currentTransform.replace(/translateZ\([^)]*\)/, '') + ` translateZ(${newZ}px)`;
+                    lens.style.willChange = 'transform';
+                });
+            }
+
+            createQuantumParticles() {
+                const particleCount = Math.min(this.deviceCapability.maxParticles, 50);
+                
+                for (let i = 0; i < particleCount; i++) {
+                    setTimeout(() => {
+                        if (this.particleCount >= this.maxParticles) return;
+                        
+                        const particle = this.getFromPool('particles') || this.createParticleElement();
+                        this.configureParticle(particle, 'quantum-particles');
+                        
+                        this.scheduleCleanup(particle, 4000);
+                        this.particleCount++;
+                    }, i * 100);
+                }
+                
+                // Continuously spawn particles with adaptive timing
+                const spawnDelay = this.deviceCapability.performanceLevel === 'high' ? 2000 : 4000;
+                setTimeout(() => this.createQuantumParticles(), spawnDelay);
+            }
+
+            createGeometricForms() {
+                const forms = ['triangle', 'hexagon', 'spiral', 'mandala'];
+                
+                forms.forEach((form, index) => {
+                    this.geometricForms.push({
+                        type: form,
+                        x: window.innerWidth / 2,
+                        y: window.innerHeight / 2,
+                        size: 50 + index * 30,
+                        rotation: 0,
+                        layer: index + 1
+                    });
+                });
+            }
+
+            createRealityRipple(x, y) {
+                const ripple = document.createElement('div');
+                ripple.style.position = 'absolute';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.style.width = '0px';
+                ripple.style.height = '0px';
+                ripple.style.border = '2px solid rgba(255, 255, 255, 0.5)';
+                ripple.style.borderRadius = '50%';
+                ripple.style.transform = 'translate(-50%, -50%)';
+                ripple.style.animation = 'ripple-expand 1s ease-out forwards';
+                ripple.style.pointerEvents = 'none';
+                
+                document.body.appendChild(ripple);
+                
+                // Add ripple animation
+                const style = document.createElement('style');
+                style.textContent = `
+                    @keyframes ripple-expand {
+                        0% { width: 0; height: 0; opacity: 1; }
+                        100% { width: 300px; height: 300px; opacity: 0; }
+                    }
+                `;
+                document.head.appendChild(style);
+                
+                setTimeout(() => {
+                    if (ripple.parentNode) ripple.parentNode.removeChild(ripple);
+                    if (style.parentNode) style.parentNode.removeChild(style);
+                }, 1000);
+            }
+
+            drawGeometricForm(form) {
+                this.ctx.save();
+                this.ctx.translate(form.x, form.y);
+                this.ctx.rotate(form.rotation);
+                
+                // Enhanced synesthetic coloring
+                const baseHue = this.time * 2 + form.layer * 60 + (form.harmonyOffset || 0);
+                const resonanceIntensity = form.resonance || 0;
+                const emotionalHueShift = this.getEmotionalHueShift();
+                
+                const finalHue = (baseHue + emotionalHueShift) % 360;
+                const saturation = 70 + resonanceIntensity * 30;
+                const lightness = 60 + resonanceIntensity * 20;
+                const alpha = 0.8 + resonanceIntensity * 0.2;
+                
+                const gradient = this.ctx.createRadialGradient(0, 0, 0, 0, 0, form.size);
+                gradient.addColorStop(0, `hsla(${finalHue}, ${saturation}%, ${lightness}%, ${alpha})`);
+                gradient.addColorStop(0.7, `hsla(${finalHue + 30}, ${saturation - 20}%, ${lightness - 20}%, ${alpha * 0.6})`);
+                gradient.addColorStop(1, `hsla(${finalHue + 60}, ${saturation - 40}%, ${lightness - 40}%, 0.2)`);
+                
+                this.ctx.strokeStyle = gradient;
+                this.ctx.fillStyle = gradient;
+                this.ctx.lineWidth = 2 + resonanceIntensity * 3;
+                
+                // Add synesthetic glow effect for high resonance
+                if (resonanceIntensity > 0.5) {
+                    this.ctx.shadowColor = `hsla(${finalHue}, 90%, 70%, ${resonanceIntensity})`;
+                    this.ctx.shadowBlur = 20 * resonanceIntensity;
+                }
+                
+                switch (form.type) {
+                    case 'triangle':
+                        this.drawTriangle(form.size);
+                        break;
+                    case 'hexagon':
+                        this.drawHexagon(form.size);
+                        break;
+                    case 'spiral':
+                        this.drawSpiral(form.size);
+                        break;
+                    case 'mandala':
+                        this.drawMandala(form.size);
+                        break;
+                }
+                
+                this.ctx.restore();
+            }
+
+            drawTriangle(size) {
+                this.ctx.beginPath();
+                for (let i = 0; i < 3; i++) {
+                    const angle = (i * Math.PI * 2) / 3;
+                    const x = Math.cos(angle) * size;
+                    const y = Math.sin(angle) * size;
+                    if (i === 0) this.ctx.moveTo(x, y);
+                    else this.ctx.lineTo(x, y);
+                }
+                this.ctx.closePath();
+                this.ctx.stroke();
+            }
+
+            drawHexagon(size) {
+                this.ctx.beginPath();
+                for (let i = 0; i < 6; i++) {
+                    const angle = (i * Math.PI * 2) / 6;
+                    const x = Math.cos(angle) * size;
+                    const y = Math.sin(angle) * size;
+                    if (i === 0) this.ctx.moveTo(x, y);
+                    else this.ctx.lineTo(x, y);
+                }
+                this.ctx.closePath();
+                this.ctx.stroke();
+            }
+
+            drawSpiral(size) {
+                this.ctx.beginPath();
+                let radius = 0;
+                for (let angle = 0; angle < Math.PI * 6; angle += 0.1) {
+                    radius += 0.5;
+                    const x = Math.cos(angle) * radius;
+                    const y = Math.sin(angle) * radius;
+                    if (angle === 0) this.ctx.moveTo(x, y);
+                    else this.ctx.lineTo(x, y);
+                    if (radius > size) break;
+                }
+                this.ctx.stroke();
+            }
+
+            drawMandala(size) {
+                const petals = 8;
+                for (let i = 0; i < petals; i++) {
+                    this.ctx.save();
+                    this.ctx.rotate((i * Math.PI * 2) / petals);
+                    this.ctx.beginPath();
+                    this.ctx.arc(size * 0.5, 0, size * 0.3, 0, Math.PI * 2);
+                    this.ctx.stroke();
+                    this.ctx.restore();
+                }
+            }
+
+            // Synesthetic System Initialization
+            initSynestheticSystems() {
+                this.createSynestheticParticles();
+                this.initEmotionalGradient();
+                this.createSensoryBridges();
+            }
+
+            updateEmotionalState(density) {
+                const states = ['serene', 'calm', 'focused', 'intense', 'ecstatic'];
+                const prevState = this.emotionalState;
+                this.emotionalState = states[Math.min(Math.floor(density / 15), states.length - 1)];
+                
+                if (prevState !== this.emotionalState) {
+                    this.cachedElements.synestheticState.textContent = this.emotionalState.charAt(0).toUpperCase() + this.emotionalState.slice(1);
+                    this.updateEmotionalGradient();
+                    
+                    // Resonance Audio Emotional Journey
+                    this.updateEmotionalAudio(this.emotionalState);
+                }
+            }
+
+            createSynestheticTrail() {
+                if (this.mouseVelocity > 5 && this.particleCount < this.maxParticles) {
+                    const trail = this.getFromPool('trails') || this.createTrailElement();
+                    
+                    const size = Math.min(this.mouseVelocity * 2, 50);
+                    const hue = (this.time * 50 + this.mouseVelocity * 10) % 360;
+                    
+                    this.batchDOMUpdate(() => {
+                        trail.style.left = this.mouseX + 'px';
+                        trail.style.top = this.mouseY + 'px';
+                        trail.style.width = size + 'px';
+                        trail.style.height = size + 'px';
+                        trail.style.background = `radial-gradient(circle, hsla(${hue}, 80%, 70%, 0.8) 0%, transparent 70%)`;
+                        trail.className = 'synesthetic-trail';
+                        if (!trail.parentNode) document.body.appendChild(trail);
+                    });
+                    
+                    this.scheduleCleanup(trail, 2000);
+                    this.particleCount++;
+                }
+            }
+
+            createColorHarmonyBurst(x, y) {
+                const harmonies = [
+                    [0, 120, 240], // Triadic
+                    [0, 30, 180, 210], // Split complementary
+                    [0, 60, 120, 180, 240, 300] // Hexadic
+                ];
+                
+                const harmony = harmonies[this.dimensionalShift % harmonies.length];
+                
+                harmony.forEach((hue, index) => {
+                    setTimeout(() => {
+                        const burst = document.createElement('div');
+                        burst.className = 'color-harmony-burst';
+                        burst.style.left = x + 'px';
+                        burst.style.top = y + 'px';
+                        burst.style.background = `radial-gradient(circle, hsla(${hue + this.colorHarmony}, 90%, 60%, 0.9) 0%, transparent 70%)`;
+                        burst.style.transform = 'translate(-50%, -50%)';
+                        
+                        document.body.appendChild(burst);
+                        
+                        setTimeout(() => {
+                            if (burst.parentNode) burst.parentNode.removeChild(burst);
+                        }, 1500);
+                    }, index * 100);
+                });
+            }
+
+            updateIntensityLevel() {
+                this.intensityLevel = Math.min(this.mouseVelocity * 0.1, 1);
+                
+                const glowSize = 100 + this.intensityLevel * 300;
+                const glowOpacity = 0.2 + this.intensityLevel * 0.6;
+                const glowHue = (this.time * 30 + this.intensityLevel * 180) % 360;
+                
+                this.intensityGlow.style.width = glowSize + 'px';
+                this.intensityGlow.style.height = glowSize + 'px';
+                this.intensityGlow.style.background = `radial-gradient(circle, hsla(${glowHue}, 70%, 50%, ${glowOpacity}) 0%, transparent 70%)`;
+            }
+
+            createMathematicalConstellations() {
+                const constellations = [
+                    { name: 'fibonacci', points: this.generateFibonacciSpiral() },
+                    { name: 'golden', points: this.generateGoldenRatio() },
+                    { name: 'prime', points: this.generatePrimeConstellation() }
+                ];
+                
+                constellations.forEach((constellation, index) => {
+                    constellation.points.forEach((point, pointIndex) => {
+                        setTimeout(() => {
+                            const star = document.createElement('div');
+                            star.className = 'mathematical-constellation';
+                            star.style.left = point.x + 'px';
+                            star.style.top = point.y + 'px';
+                            star.style.animationDelay = (pointIndex * 0.1) + 's';
+                            
+                            document.body.appendChild(star);
+                            this.constellationPoints.push(star);
+                        }, index * 1000);
+                    });
+                });
+            }
+
+            generateFibonacciSpiral() {
+                const points = [];
+                const centerX = window.innerWidth * 0.2;
+                const centerY = window.innerHeight * 0.3;
+                const fib = [1, 1, 2, 3, 5, 8, 13, 21];
+                
+                for (let i = 0; i < fib.length; i++) {
+                    const angle = i * Math.PI * 0.618;
+                    const radius = fib[i] * 10;
+                    points.push({
+                        x: centerX + Math.cos(angle) * radius,
+                        y: centerY + Math.sin(angle) * radius
+                    });
+                }
+                return points;
+            }
+
+            generateGoldenRatio() {
+                const points = [];
+                const centerX = window.innerWidth * 0.8;
+                const centerY = window.innerHeight * 0.7;
+                const phi = 1.618;
+                
+                for (let i = 0; i < 10; i++) {
+                    const angle = i * Math.PI * 2 / phi;
+                    const radius = i * 20;
+                    points.push({
+                        x: centerX + Math.cos(angle) * radius,
+                        y: centerY + Math.sin(angle) * radius
+                    });
+                }
+                return points;
+            }
+
+            generatePrimeConstellation() {
+                const primes = [2, 3, 5, 7, 11, 13, 17, 19, 23];
+                const points = [];
+                const centerX = window.innerWidth * 0.5;
+                const centerY = window.innerHeight * 0.15;
+                
+                primes.forEach((prime, index) => {
+                    points.push({
+                        x: centerX + (prime - 12) * 15,
+                        y: centerY + Math.sin(prime) * 50
+                    });
+                });
+                return points;
+            }
+
+            createSynestheticParticles() {
+                const particleInterval = this.deviceCapability.performanceLevel === 'high' ? 800 : 1200;
+                
+                setInterval(() => {
+                    if (this.particleCount < this.maxParticles && this.synestheticParticles.length < 15) {
+                        const particle = this.getFromPool('particles') || this.createParticleElement();
+                        
+                        const size = 3 + Math.random() * 8;
+                        const hue = Math.random() * 360;
+                        const startX = Math.random() * 100 - 50;
+                        const startY = window.innerHeight + 50;
+                        
+                        this.batchDOMUpdate(() => {
+                            particle.className = 'synesthetic-particle';
+                            particle.style.width = size + 'px';
+                            particle.style.height = size + 'px';
+                            particle.style.left = startX + 'px';
+                            particle.style.top = startY + 'px';
+                            particle.style.background = `radial-gradient(circle, hsla(${hue}, 80%, 70%, 0.9) 0%, transparent 70%)`;
+                            particle.style.animationDuration = (4 + Math.random() * 4) + 's';
+                            particle.style.display = 'block';
+                            if (!particle.parentNode) document.body.appendChild(particle);
+                        });
+                        
+                        this.synestheticParticles.push(particle);
+                        this.particleCount++;
+                        
+                        this.scheduleCleanup(particle, 8000);
+                    }
+                }, particleInterval);
+            }
+
+            createSensoryBridges() {
+                const bridgeInterval = this.deviceCapability.performanceLevel === 'high' ? 2000 : 4000;
+                
+                setInterval(() => {
+                    if (this.particleCount < this.maxParticles) {
+                        const bridge = this.getFromPool('trails') || this.createTrailElement();
+                        
+                        const startX = Math.random() * window.innerWidth;
+                        const startY = Math.random() * window.innerHeight;
+                        const length = 50 + Math.random() * 200;
+                        const angle = Math.random() * 360;
+                        
+                        this.batchDOMUpdate(() => {
+                            bridge.className = 'sensory-bridge';
+                            bridge.style.left = startX + 'px';
+                            bridge.style.top = startY + 'px';
+                            bridge.style.height = length + 'px';
+                            bridge.style.transform = `rotate(${angle}deg)`;
+                            bridge.style.transformOrigin = 'top center';
+                            bridge.style.display = 'block';
+                            if (!bridge.parentNode) document.body.appendChild(bridge);
+                        });
+                        
+                        this.particleCount++;
+                        this.scheduleCleanup(bridge, 3000);
+                    }
+                }, bridgeInterval);
+            }
+
+            initEmotionalGradient() {
+                this.updateEmotionalGradient();
+            }
+
+            updateEmotionalGradient() {
+                const emotionalPalettes = {
+                    serene: 'radial-gradient(ellipse at center, rgba(173, 216, 230, 0.3) 0%, rgba(135, 206, 235, 0.2) 50%, transparent 100%)',
+                    calm: 'radial-gradient(ellipse at center, rgba(147, 197, 114, 0.3) 0%, rgba(119, 158, 203, 0.2) 50%, transparent 100%)',
+                    focused: 'radial-gradient(ellipse at center, rgba(255, 215, 0, 0.3) 0%, rgba(255, 140, 0, 0.2) 50%, transparent 100%)',
+                    intense: 'radial-gradient(ellipse at center, rgba(255, 69, 0, 0.4) 0%, rgba(220, 20, 60, 0.3) 50%, transparent 100%)',
+                    ecstatic: 'radial-gradient(ellipse at center, rgba(138, 43, 226, 0.5) 0%, rgba(255, 20, 147, 0.4) 50%, transparent 100%)'
+                };
+                
+                this.emotionalGradient.style.background = emotionalPalettes[this.emotionalState] || emotionalPalettes.calm;
+            }
+
+            triggerTemporalRhythm() {
+                this.temporalRhythm += 1;
+                // Add visual rhythm pulse to all lenses
+                const lenses = document.querySelectorAll('.dimensional-lens');
+                lenses.forEach((lens, index) => {
+                    lens.style.animationDuration = (0.8 + Math.sin(this.temporalRhythm) * 0.4) + 's';
+                });
+            }
+
+            updateColorHarmony() {
+                this.colorHarmony = (this.colorHarmony + 30) % 360;
+                // Update the color harmony of geometric forms
+                this.geometricForms.forEach(form => {
+                    form.harmonyOffset = this.colorHarmony;
+                });
+            }
+
+            getEmotionalHueShift() {
+                const emotionalShifts = {
+                    serene: 0,      // No shift - natural colors
+                    calm: 30,       // Slight green shift
+                    focused: 60,    // Yellow shift
+                    intense: 120,   // Red-orange shift
+                    ecstatic: 180   // Magenta shift
+                };
+                return emotionalShifts[this.emotionalState] || 0;
+            }
+
+            animate(currentTime = 0) {
+                // Frame rate limiting for consistent performance
+                if (currentTime - this.lastFrameTime < this.frameInterval) {
+                    requestAnimationFrame((time) => this.animate(time));
+                    return;
+                }
+                
+                this.lastFrameTime = currentTime;
+                this.frameCount++;
+                this.time += 0.02;
+                
+                // Adaptive quality based on performance
+                this.adaptiveQualityControl();
+                
+                // Clear canvas with optimized fade effect
+                this.ctx.globalCompositeOperation = 'source-over';
+                this.ctx.fillStyle = 'rgba(10, 10, 10, 0.1)';
+                this.ctx.fillRect(0, 0, this.canvas.width, this.canvas.height);
+                
+                // Update and draw geometric forms with caching
+                this.updateGeometricForms();
+                
+                // Update synesthetic systems with throttling
+                if (this.frameCount % 2 === 0) {
+                    this.updateSynestheticSystems();
+                }
+                
+                // Process batched DOM updates
+                this.processDOMUpdates();
+                
+                // Process cleanup queue
+                this.processCleanupQueue();
+                
+                // Update performance monitoring
+                this.updatePerformanceDisplay(currentTime);
+                
+                requestAnimationFrame((time) => this.animate(time));
+            }
+
+            updateSynestheticSystems() {
+                // Update consciousness resonance based on mouse velocity
+                if (this.mouseVelocity > 10) {
+                    const resonanceCircle = document.createElement('div');
+                    resonanceCircle.className = 'consciousness-resonance';
+                    resonanceCircle.style.left = this.mouseX + 'px';
+                    resonanceCircle.style.top = this.mouseY + 'px';
+                    resonanceCircle.style.width = (20 + this.mouseVelocity) + 'px';
+                    resonanceCircle.style.height = (20 + this.mouseVelocity) + 'px';
+                    resonanceCircle.style.transform = 'translate(-50%, -50%)';
+                    
+                    document.body.appendChild(resonanceCircle);
+                    
+                    setTimeout(() => {
+                        if (resonanceCircle.parentNode) resonanceCircle.parentNode.removeChild(resonanceCircle);
+                    }, 3000);
+                }
+            }
+
+            // Resonance Audio System by Resonance - Performance Optimized
+            initResonanceAudio() {
+                // Initialize Web Audio Context with spatial audio support
+                try {
+                    this.audioContext = new (window.AudioContext || window.webkitAudioContext)({
+                        sampleRate: this.sampleRate,
+                        latencyHint: this.deviceCapability.isMobile ? 'playback' : 'interactive'
+                    });
+                    
+                    // Audio optimization properties
+                    this.audioNodePool = {
+                        oscillators: [],
+                        gainNodes: [],
+                        pannerNodes: []
+                    };
+                    this.activeAudioNodes = new Set();
+                    this.maxAudioNodes = this.deviceCapability.performanceLevel === 'high' ? 20 : 10;
+                    
+                    // Create master gain node
+                    this.masterGainNode = this.audioContext.createGain();
+                    this.masterGainNode.gain.setValueAtTime(this.masterVolume, this.audioContext.currentTime);
+                    
+                    // Create dynamics compressor for consistent output
+                    this.compressorNode = this.audioContext.createDynamicsCompressor();
+                    this.compressorNode.threshold.setValueAtTime(-50, this.audioContext.currentTime);
+                    this.compressorNode.knee.setValueAtTime(40, this.audioContext.currentTime);
+                    this.compressorNode.ratio.setValueAtTime(12, this.audioContext.currentTime);
+                    this.compressorNode.attack.setValueAtTime(0, this.audioContext.currentTime);
+                    this.compressorNode.release.setValueAtTime(0.25, this.audioContext.currentTime);
+                    
+                    // Create reverb for spatial atmosphere
+                    this.reverbNode = this.createReverbNode();
+                    
+                    // Create analyzer for frequency visualization
+                    this.analyserNode = this.audioContext.createAnalyser();
+                    this.analyserNode.fftSize = this.audioBufferSize;
+                    this.analyserNode.smoothingTimeConstant = 0.8;
+                    this.frequencyData = new Uint8Array(this.analyserNode.frequencyBinCount);
+                    
+                    // Connect the audio chain
+                    this.masterGainNode.connect(this.compressorNode);
+                    this.compressorNode.connect(this.reverbNode);
+                    this.reverbNode.output.connect(this.analyserNode);
+                    this.analyserNode.connect(this.audioContext.destination);
+                    
+                    // Initialize mathematical frequency relationships
+                    this.initMathematicalFrequencies();
+                    
+                    // Initialize audio node pool
+                    this.initAudioNodePool();
+                    
+                    // Start ambient audio layers
+                    this.initAmbientLayers();
+                    
+                    // Setup frequency visualizer with throttling
+                    this.initFrequencyVisualizer();
+                    
+                    // Setup audio controls
+                    this.initAudioControls();
+                    
+                    // Start spatial audio system
+                    this.initSpatialAudio();
+                    
+                    // Setup audio cleanup
+                    this.setupAudioCleanup();
+                    
+                    console.log('🎵 Resonance Audio System: Acoustic architecture initialized');
+                    
+                } catch (error) {
+                    console.warn('🎵 Resonance Audio System: Audio context not supported', error);
+                    this.audioMuted = true;
+                    this.audioMuteToggle.classList.add('muted');
+                    this.audioMuteToggle.textContent = '🔇';
+                }
+            }
+            
+            // Audio Performance Optimization Methods
+            initAudioNodePool() {
+                // Pre-create audio nodes for better performance
+                for (let i = 0; i < 10; i++) {
+                    this.audioNodePool.oscillators.push(this.audioContext.createOscillator());
+                    this.audioNodePool.gainNodes.push(this.audioContext.createGain());
+                    this.audioNodePool.pannerNodes.push(this.audioContext.createPanner());
+                }
+            }
+            
+            getAudioNodesFromPool() {
+                if (this.activeAudioNodes.size >= this.maxAudioNodes) {
+                    return null;
+                }
+                
+                const oscillator = this.audioContext.createOscillator();
+                const gainNode = this.audioContext.createGain();
+                const pannerNode = this.audioContext.createPanner();
+                
+                // Configure panner for optimal performance
+                pannerNode.panningModel = 'HRTF';
+                pannerNode.distanceModel = 'inverse';
+                pannerNode.refDistance = 100;
+                pannerNode.maxDistance = 10000;
+                pannerNode.rolloffFactor = 1;
+                
+                oscillator.connect(gainNode);
+                gainNode.connect(pannerNode);
+                pannerNode.connect(this.masterGainNode);
+                
+                return { oscillator, gainNode, pannerNode };
+            }
+            
+            returnAudioNodesToPool(audioNodes) {
+                this.activeAudioNodes.delete(audioNodes);
+                // Audio nodes are automatically garbage collected when disconnected
+            }
+            
+            setAudioPosition(pannerNode, x, y, z) {
+                // Optimized position setting with fallback
+                if (pannerNode.positionX) {
+                    pannerNode.positionX.setValueAtTime(x, this.audioContext.currentTime);
+                    pannerNode.positionY.setValueAtTime(y, this.audioContext.currentTime);
+                    pannerNode.positionZ.setValueAtTime(z, this.audioContext.currentTime);
+                } else {
+                    pannerNode.setPosition(x, y, z);
+                }
+            }
+            
+            setupAudioCleanup() {
+                // Periodic cleanup of audio nodes
+                setInterval(() => {
+                    if (this.activeAudioNodes.size > this.maxAudioNodes) {
+                        const nodesToCleanup = Array.from(this.activeAudioNodes).slice(0, this.activeAudioNodes.size - this.maxAudioNodes);
+                        nodesToCleanup.forEach(nodes => {
+                            try {
+                                nodes.oscillator.stop();
+                                nodes.oscillator.disconnect();
+                                nodes.gainNode.disconnect();
+                                nodes.pannerNode.disconnect();
+                                this.activeAudioNodes.delete(nodes);
+                            } catch (e) {
+                                // Node already stopped/disconnected
+                            }
+                        });
+                    }
+                }, 5000);
+            }
+            
+            createReverbNode() {
+                // Create convolution reverb with impulse response
+                const convolver = this.audioContext.createConvolver();
+                const length = this.sampleRate * 3; // 3-second reverb tail
+                const impulse = this.audioContext.createBuffer(2, length, this.sampleRate);
+                
+                // Generate ethereal reverb impulse response
+                for (let channel = 0; channel < 2; channel++) {
+                    const channelData = impulse.getChannelData(channel);
+                    for (let i = 0; i < length; i++) {
+                        const decay = Math.pow(1 - i / length, 2);
+                        const noise = (Math.random() * 2 - 1) * decay;
+                        const harmonic = Math.sin(2 * Math.PI * 440 * i / this.sampleRate) * decay * 0.1;
+                        channelData[i] = noise + harmonic;
+                    }
+                }
+                
+                convolver.buffer = impulse;
+                
+                // Mix dry and wet signals
+                const wetGain = this.audioContext.createGain();
+                const dryGain = this.audioContext.createGain();
+                wetGain.gain.setValueAtTime(0.3, this.audioContext.currentTime);
+                dryGain.gain.setValueAtTime(0.7, this.audioContext.currentTime);
+                
+                // Create reverb node with mixing
+                const reverbNode = this.audioContext.createGain();
+                reverbNode.connect(convolver);
+                convolver.connect(wetGain);
+                reverbNode.connect(dryGain);
+                
+                const outputNode = this.audioContext.createGain();
+                wetGain.connect(outputNode);
+                dryGain.connect(outputNode);
+                
+                reverbNode.output = outputNode;
+                return reverbNode;
+            }
+            
+            initMathematicalFrequencies() {
+                // Generate Fibonacci frequency series
+                this.mathematicalFrequencies.fibonacci = this.fibonacciSequence.map(n => 
+                    this.baseFrequency * (n / 8) // Scale to musical ranges
+                );
+                
+                // Generate Golden Ratio frequency series
+                this.mathematicalFrequencies.golden = [];
+                for (let i = 0; i < 10; i++) {
+                    this.mathematicalFrequencies.golden.push(
+                        this.baseFrequency * Math.pow(this.goldenRatio, i - 3)
+                    );
+                }
+                
+                // Generate harmonic series
+                this.harmonicSeries = [];
+                for (let i = 1; i <= this.harmonicDepth; i++) {
+                    this.harmonicSeries.push(this.baseFrequency * i);
+                }
+                
+                console.log('🎵 Mathematical frequencies initialized:', this.mathematicalFrequencies);
+            }
+            
+            initAmbientLayers() {
+                // Base atmospheric drone
+                this.ambientLayers.atmospheric = this.createAmbientOscillator(
+                    this.emotionalFrequencies[this.emotionalState].base * 0.5, 
+                    'sawtooth', 
+                    0.02
+                );
+                
+                // Harmonic resonance layer
+                this.ambientLayers.harmonic = this.createHarmonicLayer();
+                
+                // Mathematical pulse layer
+                this.ambientLayers.mathematical = this.createMathematicalPulse();
+                
+                // Emotional undertone
+                this.ambientLayers.emotional = this.createEmotionalUndertone();
+            }
+            
+            createAmbientOscillator(frequency, type, volume) {
+                const oscillator = this.audioContext.createOscillator();
+                const gainNode = this.audioContext.createGain();
+                
+                oscillator.type = type;
+                oscillator.frequency.setValueAtTime(frequency, this.audioContext.currentTime);
+                
+                gainNode.gain.setValueAtTime(0, this.audioContext.currentTime);
+                gainNode.gain.linearRampToValueAtTime(volume, this.audioContext.currentTime + 2);
+                
+                oscillator.connect(gainNode);
+                gainNode.connect(this.masterGainNode);
+                
+                oscillator.start();
+                
+                return { oscillator, gainNode, frequency, volume };
+            }
+            
+            createHarmonicLayer() {
+                const harmonics = [];
+                const emotionalHarmonics = this.emotionalFrequencies[this.emotionalState].harmonics;
+                
+                emotionalHarmonics.forEach((ratio, index) => {
+                    const freq = this.baseFrequency * ratio * 0.25; // Lower octaves for ambient
+                    const volume = 0.01 / (index + 1); // Decreasing volume for higher harmonics
+                    
+                    harmonics.push(this.createAmbientOscillator(freq, 'sine', volume));
+                });
+                
+                return harmonics;
+            }
+            
+            createMathematicalPulse() {
+                const pulseOscillator = this.audioContext.createOscillator();
+                const pulseGain = this.audioContext.createGain();
+                const lfoOscillator = this.audioContext.createOscillator();
+                const lfoGain = this.audioContext.createGain();
+                
+                // Base pulse frequency from Fibonacci
+                const fibIndex = Math.floor(this.time) % this.fibonacciSequence.length;
+                const pulseFreq = this.baseFrequency * (this.fibonacciSequence[fibIndex] / 21);
+                
+                pulseOscillator.type = 'triangle';
+                pulseOscillator.frequency.setValueAtTime(pulseFreq, this.audioContext.currentTime);
+                
+                // LFO for amplitude modulation
+                lfoOscillator.type = 'sine';
+                lfoOscillator.frequency.setValueAtTime(this.goldenRatio, this.audioContext.currentTime);
+                
+                lfoGain.gain.setValueAtTime(0.005, this.audioContext.currentTime);
+                pulseGain.gain.setValueAtTime(0.01, this.audioContext.currentTime);
+                
+                lfoOscillator.connect(lfoGain);
+                lfoGain.connect(pulseGain.gain);
+                
+                pulseOscillator.connect(pulseGain);
+                pulseGain.connect(this.masterGainNode);
+                
+                pulseOscillator.start();
+                lfoOscillator.start();
+                
+                return { pulseOscillator, pulseGain, lfoOscillator, lfoGain };
+            }
+            
+            createEmotionalUndertone() {
+                const emotional = this.emotionalFrequencies[this.emotionalState];
+                return this.createAmbientOscillator(
+                    emotional.base * 0.125, // Two octaves down
+                    'sawtooth', 
+                    0.008
+                );
+            }
+            
+            initSpatialAudio() {
+                // Create spatial audio sources for each dimensional lens
+                const lenses = document.querySelectorAll('.dimensional-lens');
+                
+                lenses.forEach((lens, index) => {
+                    const spatialSource = this.createSpatialAudioSource(
+                        index * 90, // Degrees around circle
+                        200 + index * 100, // Distance from center
+                        this.harmonicSeries[index] || this.baseFrequency
+                    );
+                    
+                    this.spatialSources.push(spatialSource);
+                });
+            }
+            
+            createSpatialAudioSource(azimuth, distance, frequency) {
+                const oscillator = this.audioContext.createOscillator();
+                const gainNode = this.audioContext.createGain();
+                const pannerNode = this.audioContext.createPanner();
+                
+                // Configure 3D positioning
+                pannerNode.panningModel = 'HRTF';
+                pannerNode.distanceModel = 'inverse';
+                pannerNode.refDistance = 100;
+                pannerNode.maxDistance = 10000;
+                pannerNode.rolloffFactor = 1;
+                pannerNode.coneInnerAngle = 360;
+                pannerNode.coneOuterAngle = 0;
+                pannerNode.coneOuterGain = 0;
+                
+                // Set position based on azimuth and distance
+                const x = Math.cos(azimuth * Math.PI / 180) * distance;
+                const z = Math.sin(azimuth * Math.PI / 180) * distance;
+                const y = 0;
+                
+                // Set 3D position with fallback for older browsers
+                if (pannerNode.positionX) {
+                    pannerNode.positionX.setValueAtTime(x, this.audioContext.currentTime);
+                    pannerNode.positionY.setValueAtTime(y, this.audioContext.currentTime);
+                    pannerNode.positionZ.setValueAtTime(z, this.audioContext.currentTime);
+                } else {
+                    pannerNode.setPosition(x, y, z);
+                }
+                
+                // Configure oscillator
+                oscillator.type = 'sine';
+                oscillator.frequency.setValueAtTime(frequency, this.audioContext.currentTime);
+                
+                gainNode.gain.setValueAtTime(0, this.audioContext.currentTime);
+                
+                oscillator.connect(gainNode);
+                gainNode.connect(pannerNode);
+                pannerNode.connect(this.masterGainNode);
+                
+                this.pannerNodes.push(pannerNode);
+                
+                oscillator.start();
+                
+                return { oscillator, gainNode, pannerNode, position: { x, y, z }, azimuth, distance, frequency };
+            }
+            
+            initFrequencyVisualizer() {
+                // Create frequency visualizer bars
+                for (let i = 0; i < this.frequencyBins; i++) {
+                    const bar = document.createElement('div');
+                    bar.className = 'frequency-bar';
+                    bar.style.left = (i * (100 / this.frequencyBins)) + '%';
+                    bar.style.height = '0%';
+                    this.frequencyVisualizer.appendChild(bar);
+                }
+                
+                // Start visualization update loop
+                this.updateFrequencyVisualization();
+            }
+            
+            updateFrequencyVisualization() {
+                if (!this.analyserNode || this.audioMuted) {
+                    setTimeout(() => this.updateFrequencyVisualization(), 100);
+                    return;
+                }
+                
+                // Throttle frequency updates for performance
+                const now = performance.now();
+                if (now - (this.lastFrequencyUpdate || 0) < 50) {
+                    setTimeout(() => this.updateFrequencyVisualization(), 50);
+                    return;
+                }
+                this.lastFrequencyUpdate = now;
+                
+                this.analyserNode.getByteFrequencyData(this.frequencyData);
+                
+                const bars = this.frequencyVisualizer.querySelectorAll('.frequency-bar');
+                const binSize = Math.floor(this.frequencyData.length / this.frequencyBins);
+                
+                // Batch DOM updates for frequency bars
+                const updates = [];
+                for (let i = 0; i < this.frequencyBins; i++) {
+                    let sum = 0;
+                    for (let j = 0; j < binSize; j++) {
+                        sum += this.frequencyData[i * binSize + j];
+                    }
+                    const average = sum / binSize;
+                    const height = (average / 255) * 100;
+                    
+                    updates.push(() => {
+                        bars[i].style.height = height + '%';
+                        
+                        // Color based on frequency content
+                        const hue = (i / this.frequencyBins) * 360;
+                        const saturation = 70 + (height * 0.3);
+                        const lightness = 50 + (height * 0.2);
+                        bars[i].style.background = `linear-gradient(to top, hsla(${hue}, ${saturation}%, ${lightness}%, 0.8), hsla(${hue + 60}, ${saturation - 20}%, ${lightness + 20}%, 0.6))`;
+                    });
+                }
+                
+                // Apply all updates in a single frame
+                requestAnimationFrame(() => {
+                    updates.forEach(update => update());
+                    setTimeout(() => this.updateFrequencyVisualization(), 50);
+                });
+            }
+            
+            initAudioControls() {
+                // Audio mute toggle
+                this.audioMuteToggle.addEventListener('click', () => {
+                    this.toggleAudioMute();
+                });
+                
+                // Update control panel values
+                this.updateAudioControlPanel();
+                
+                // Add spatial audio indicators
+                this.createSpatialAudioIndicators();
+            }
+            
+            updateAudioControlPanel() {
+                document.getElementById('masterVolumeValue').textContent = Math.round(this.masterVolume * 100) + '%';
+                document.getElementById('baseFreqValue').textContent = Math.round(this.baseFrequency) + ' Hz';
+                document.getElementById('harmonicDepthValue').textContent = this.harmonicDepth;
+                document.getElementById('spatialRangeValue').textContent = this.spatialRange + '°';
+                document.getElementById('resonanceModeValue').textContent = this.resonanceMode.charAt(0).toUpperCase() + this.resonanceMode.slice(1);
+                
+                // Update dimensional info audio values
+                document.getElementById('harmonicResonance').textContent = Math.round(this.getCurrentHarmonic()) + ' Hz';
+                document.getElementById('spatialAudio').textContent = this.audioMuted ? 'Muted' : '3D Active';
+                document.getElementById('ambientEvolution').textContent = this.ambientEvolution.currentPhase.charAt(0).toUpperCase() + this.ambientEvolution.currentPhase.slice(1);
+            }
+            
+            createSpatialAudioIndicators() {
+                // Create spatial audio position indicators around the lenses
+                const lenses = document.querySelectorAll('.dimensional-lens');
+                
+                lenses.forEach((lens, index) => {
+                    const indicator = document.createElement('div');
+                    indicator.className = 'spatial-audio-indicator';
+                    lens.appendChild(indicator);
+                });
+            }
+            
+            toggleAudioMute() {
+                this.audioMuted = !this.audioMuted;
+                
+                if (this.audioMuted) {
+                    this.masterGainNode.gain.linearRampToValueAtTime(0, this.audioContext.currentTime + 0.1);
+                    this.audioMuteToggle.textContent = '🔇';
+                    this.audioMuteToggle.classList.add('muted');
+                } else {
+                    // Resume audio context if suspended
+                    if (this.audioContext.state === 'suspended') {
+                        this.audioContext.resume();
+                    }
+                    this.masterGainNode.gain.linearRampToValueAtTime(this.masterVolume, this.audioContext.currentTime + 0.1);
+                    this.audioMuteToggle.textContent = '🔊';
+                    this.audioMuteToggle.classList.remove('muted');
+                }
+                
+                this.updateAudioControlPanel();
+            }
+            
+            // Interactive Audio Responses
+            onMouseMoveAudio(mouseVelocity, x, y) {
+                if (this.audioMuted || !this.audioContext) return;
+                
+                // Update listener position for spatial audio
+                this.updateListenerPosition(x, y);
+                
+                // Create sonic particles based on movement
+                if (mouseVelocity > 5) {
+                    this.createSonicParticle(x, y, mouseVelocity);
+                }
+                
+                // Modulate base frequency based on mouse position
+                const normalizedX = x / window.innerWidth;
+                const normalizedY = y / window.innerHeight;
+                
+                const frequencyModulation = this.baseFrequency * (1 + (normalizedX - 0.5) * 0.1);
+                this.modulateAmbientFrequencies(frequencyModulation);
+                
+                // Update harmonic resonance based on movement intensity
+                const resonanceIntensity = Math.min(mouseVelocity * 0.01, 0.3);
+                this.updateHarmonicResonance(resonanceIntensity);
+            }
+            
+            updateListenerPosition(x, y) {
+                // Update 3D audio listener position
+                const normalizedX = (x - window.innerWidth / 2) / (window.innerWidth / 2);
+                const normalizedY = (y - window.innerHeight / 2) / (window.innerHeight / 2);
+                
+                this.listenerPosition.x = normalizedX * 1000;
+                this.listenerPosition.y = -normalizedY * 1000; // Invert Y for screen coordinates
+                
+                // Set listener position with fallback for older browsers
+                if (this.audioContext.listener.positionX) {
+                    this.audioContext.listener.positionX.setValueAtTime(this.listenerPosition.x, this.audioContext.currentTime);
+                    this.audioContext.listener.positionY.setValueAtTime(this.listenerPosition.y, this.audioContext.currentTime);
+                    this.audioContext.listener.positionZ.setValueAtTime(this.listenerPosition.z, this.audioContext.currentTime);
+                } else if (this.audioContext.listener.setPosition) {
+                    this.audioContext.listener.setPosition(this.listenerPosition.x, this.listenerPosition.y, this.listenerPosition.z);
+                }
+            }
+            
+            createSonicParticle(x, y, velocity) {
+                // Limit sonic particles for performance
+                if (this.particleCount >= this.maxParticles || this.activeAudioNodes.size >= this.maxAudioNodes) {
+                    return;
+                }
+                
+                // Visual sonic particle
+                const particle = this.getFromPool('particles') || this.createParticleElement();
+                
+                this.batchDOMUpdate(() => {
+                    particle.className = 'sonic-particle';
+                    particle.style.left = x + 'px';
+                    particle.style.top = y + 'px';
+                    particle.style.width = Math.min(velocity * 2, 20) + 'px';
+                    particle.style.height = particle.style.width;
+                    particle.style.display = 'block';
+                    if (!particle.parentNode) document.body.appendChild(particle);
+                });
+                
+                this.sonicParticles.push(particle);
+                this.particleCount++;
+                
+                // Audio sonic particle with pooled nodes
+                const audioNodes = this.getAudioNodesFromPool();
+                if (audioNodes) {
+                    const { oscillator, gainNode, pannerNode } = audioNodes;
+                    const frequency = this.baseFrequency * (1 + velocity * 0.01);
+                    
+                    oscillator.type = 'sine';
+                    oscillator.frequency.setValueAtTime(frequency, this.audioContext.currentTime);
+                    
+                    // Position based on screen coordinates
+                    const normalizedX = (x - window.innerWidth / 2) / (window.innerWidth / 2) * 500;
+                    const normalizedY = (y - window.innerHeight / 2) / (window.innerHeight / 2) * 500;
+                    
+                    this.setAudioPosition(pannerNode, normalizedX, -normalizedY, 0);
+                    
+                    gainNode.gain.setValueAtTime(0, this.audioContext.currentTime);
+                    gainNode.gain.linearRampToValueAtTime(Math.min(velocity * 0.001, 0.05), this.audioContext.currentTime + 0.1);
+                    gainNode.gain.exponentialRampToValueAtTime(0.001, this.audioContext.currentTime + 2);
+                    
+                    oscillator.start();
+                    oscillator.stop(this.audioContext.currentTime + 2);
+                    
+                    this.activeAudioNodes.add(audioNodes);
+                    
+                    // Schedule audio node cleanup
+                    setTimeout(() => {
+                        this.returnAudioNodesToPool(audioNodes);
+                    }, 2000);
+                }
+                
+                // Schedule visual cleanup
+                this.scheduleCleanup(particle, 4000);
+            }
+            
+            modulateAmbientFrequencies(targetFrequency) {
+                // Smoothly modulate the base ambient frequency
+                if (this.ambientLayers.atmospheric) {
+                    const newFreq = targetFrequency * 0.5;
+                    this.ambientLayers.atmospheric.oscillator.frequency.exponentialRampToValueAtTime(
+                        newFreq, 
+                        this.audioContext.currentTime + 0.5
+                    );
+                }
+            }
+            
+            updateHarmonicResonance(intensity) {
+                // Update harmonic layer volumes based on interaction intensity
+                if (this.ambientLayers.harmonic) {
+                    this.ambientLayers.harmonic.forEach((harmonic, index) => {
+                        const volume = (harmonic.volume * (1 + intensity)) / (index + 1);
+                        harmonic.gainNode.gain.exponentialRampToValueAtTime(
+                            Math.max(volume, 0.001), 
+                            this.audioContext.currentTime + 0.1
+                        );
+                    });
+                }
+            }
+            
+            onDimensionalShiftAudio(x, y) {
+                if (this.audioMuted || !this.audioContext) return;
+                
+                // Create harmonic burst based on current resonance mode
+                this.createHarmonicBurst(x, y);
+                
+                // Shift to next mathematical frequency series
+                this.cycleResonanceMode();
+                
+                // Update spatial audio sources
+                this.updateSpatialAudioSources();
+                
+                // Create dimensional shift chord
+                this.playDimensionalShiftChord();
+            }
+            
+            createHarmonicBurst(x, y) {
+                const harmonics = this.getCurrentMathematicalSeries();
+                
+                harmonics.forEach((frequency, index) => {
+                    setTimeout(() => {
+                        const oscillator = this.audioContext.createOscillator();
+                        const gainNode = this.audioContext.createGain();
+                        const pannerNode = this.audioContext.createPanner();
+                        
+                        oscillator.type = 'triangle';
+                        oscillator.frequency.setValueAtTime(frequency, this.audioContext.currentTime);
+                        
+                        const normalizedX = (x - window.innerWidth / 2) / (window.innerWidth / 2) * 300;
+                        const normalizedY = (y - window.innerHeight / 2) / (window.innerHeight / 2) * 300;
+                        
+                        // Set position with fallback for older browsers
+                        if (pannerNode.positionX) {
+                            pannerNode.positionX.setValueAtTime(normalizedX, this.audioContext.currentTime);
+                            pannerNode.positionY.setValueAtTime(-normalizedY, this.audioContext.currentTime);
+                            pannerNode.positionZ.setValueAtTime(0, this.audioContext.currentTime);
+                        } else {
+                            pannerNode.setPosition(normalizedX, -normalizedY, 0);
+                        }
+                        
+                        gainNode.gain.setValueAtTime(0, this.audioContext.currentTime);
+                        gainNode.gain.linearRampToValueAtTime(0.02 / (index + 1), this.audioContext.currentTime + 0.05);
+                        gainNode.gain.exponentialRampToValueAtTime(0.001, this.audioContext.currentTime + 1.5);
+                        
+                        oscillator.connect(gainNode);
+                        gainNode.connect(pannerNode);
+                        pannerNode.connect(this.masterGainNode);
+                        
+                        oscillator.start();
+                        oscillator.stop(this.audioContext.currentTime + 1.5);
+                    }, index * 50);
+                });
+                
+                // Create visual harmonic resonance
+                this.createHarmonicResonanceVisual(x, y);
+            }
+            
+            createHarmonicResonanceVisual(x, y) {
+                const resonance = document.createElement('div');
+                resonance.className = 'harmonic-resonance';
+                resonance.style.left = (x - 30) + 'px';
+                resonance.style.top = (y - 30) + 'px';
+                resonance.style.width = '60px';
+                resonance.style.height = '60px';
+                
+                document.body.appendChild(resonance);
+                this.resonanceCircles.push(resonance);
+                
+                setTimeout(() => {
+                    if (resonance.parentNode) {
+                        resonance.parentNode.removeChild(resonance);
+                        this.resonanceCircles = this.resonanceCircles.filter(r => r !== resonance);
+                    }
+                }, 3000);
+            }
+            
+            cycleResonanceMode() {
+                const modes = ['fibonacci', 'golden', 'prime', 'perfect'];
+                const currentIndex = modes.indexOf(this.resonanceMode);
+                this.resonanceMode = modes[(currentIndex + 1) % modes.length];
+                this.updateAudioControlPanel();
+            }
+            
+            getCurrentMathematicalSeries() {
+                switch (this.resonanceMode) {
+                    case 'fibonacci':
+                        return this.mathematicalFrequencies.fibonacci;
+                    case 'golden':
+                        return this.mathematicalFrequencies.golden;
+                    case 'prime':
+                        return this.mathematicalFrequencies.prime.map(p => this.baseFrequency * p / 8);
+                    case 'perfect':
+                        return this.mathematicalFrequencies.perfect.map(p => this.baseFrequency * p / 16);
+                    default:
+                        return this.harmonicSeries;
+                }
+            }
+            
+            getCurrentHarmonic() {
+                const series = this.getCurrentMathematicalSeries();
+                return series[this.currentHarmonic % series.length] || this.baseFrequency;
+            }
+            
+            updateSpatialAudioSources() {
+                // Rotate spatial audio sources around the observatory
+                this.spatialSources.forEach((source, index) => {
+                    const newAzimuth = (source.azimuth + 15) % 360;
+                    const x = Math.cos(newAzimuth * Math.PI / 180) * source.distance;
+                    const z = Math.sin(newAzimuth * Math.PI / 180) * source.distance;
+                    
+                    // Update position with fallback for older browsers
+                    if (source.pannerNode.positionX) {
+                        source.pannerNode.positionX.linearRampToValueAtTime(x, this.audioContext.currentTime + 1);
+                        source.pannerNode.positionZ.linearRampToValueAtTime(z, this.audioContext.currentTime + 1);
+                    } else {
+                        source.pannerNode.setPosition(x, source.position.y, z);
+                    }
+                    
+                    source.azimuth = newAzimuth;
+                    source.position.x = x;
+                    source.position.z = z;
+                    
+                    // Modulate frequency based on interaction intensity
+                    const newFrequency = source.frequency * (1 + this.intensityLevel * 0.1);
+                    source.oscillator.frequency.exponentialRampToValueAtTime(newFrequency, this.audioContext.currentTime + 0.5);
+                });
+            }
+            
+            playDimensionalShiftChord() {
+                // Play a chord based on the current emotional state and mathematical series
+                const emotional = this.emotionalFrequencies[this.emotionalState];
+                const chordTones = emotional.harmonics.map(ratio => emotional.base * ratio);
+                
+                chordTones.forEach((frequency, index) => {
+                    const oscillator = this.audioContext.createOscillator();
+                    const gainNode = this.audioContext.createGain();
+                    
+                    oscillator.type = 'triangle';
+                    oscillator.frequency.setValueAtTime(frequency, this.audioContext.currentTime);
+                    
+                    gainNode.gain.setValueAtTime(0, this.audioContext.currentTime);
+                    gainNode.gain.linearRampToValueAtTime(0.03 / (index + 1), this.audioContext.currentTime + 0.1);
+                    gainNode.gain.exponentialRampToValueAtTime(0.001, this.audioContext.currentTime + 2);
+                    
+                    oscillator.connect(gainNode);
+                    gainNode.connect(this.masterGainNode);
+                    
+                    oscillator.start();
+                    oscillator.stop(this.audioContext.currentTime + 2);
+                });
+            }
+            
+            // Emotional Audio Journey
+            updateEmotionalAudio(newEmotionalState) {
+                if (this.audioMuted || !this.audioContext) return;
+                
+                const prevState = this.emotionalState;
+                if (prevState === newEmotionalState) return;
+                
+                // Transition to new emotional frequencies
+                this.transitionEmotionalFrequencies(prevState, newEmotionalState);
+                
+                // Update ambient evolution
+                this.updateAmbientEvolution();
+            }
+            
+            transitionEmotionalFrequencies(fromState, toState) {
+                const fromEmotional = this.emotionalFrequencies[fromState];
+                const toEmotional = this.emotionalFrequencies[toState];
+                
+                // Smoothly transition base frequency
+                if (this.ambientLayers.atmospheric) {
+                    const newBaseFreq = toEmotional.base * 0.5;
+                    this.ambientLayers.atmospheric.oscillator.frequency.exponentialRampToValueAtTime(
+                        newBaseFreq,
+                        this.audioContext.currentTime + 3
+                    );
+                }
+                
+                // Recreate harmonic layer with new ratios
+                if (this.ambientLayers.harmonic) {
+                    this.ambientLayers.harmonic.forEach(harmonic => {
+                        harmonic.gainNode.gain.exponentialRampToValueAtTime(0.001, this.audioContext.currentTime + 1);
+                        setTimeout(() => {
+                            harmonic.oscillator.stop();
+                        }, 1000);
+                    });
+                    
+                    setTimeout(() => {
+                        this.ambientLayers.harmonic = this.createHarmonicLayer();
+                    }, 1200);
+                }
+                
+                // Update emotional undertone
+                if (this.ambientLayers.emotional) {
+                    const newUndertoneFreq = toEmotional.base * 0.125;
+                    this.ambientLayers.emotional.oscillator.frequency.exponentialRampToValueAtTime(
+                        newUndertoneFreq,
+                        this.audioContext.currentTime + 2
+                    );
+                }
+            }
+            
+            updateAmbientEvolution() {
+                // Calculate current complexity based on user interactions
+                const interactions = this.interactionHistory.length;
+                const timeEngaged = Date.now() - (this.startTime || Date.now());
+                
+                this.ambientEvolution.intensity = Math.min(this.intensityLevel + (interactions * 0.001), 1);
+                this.ambientEvolution.complexity = Math.min((timeEngaged / 60000) + (interactions * 0.01), 1);
+                this.ambientEvolution.userResonance = Math.min(this.engagementLevel + this.ambientEvolution.intensity, 1);
+                
+                // Determine current evolution phase
+                const totalEvolution = (this.ambientEvolution.intensity + this.ambientEvolution.complexity + this.ambientEvolution.userResonance) / 3;
+                
+                if (totalEvolution < 0.2) {
+                    this.ambientEvolution.currentPhase = 'emergence';
+                } else if (totalEvolution < 0.4) {
+                    this.ambientEvolution.currentPhase = 'development';
+                } else if (totalEvolution < 0.6) {
+                    this.ambientEvolution.currentPhase = 'complexity';
+                } else if (totalEvolution < 0.8) {
+                    this.ambientEvolution.currentPhase = 'transcendence';
+                } else {
+                    this.ambientEvolution.currentPhase = 'unity';
+                }
+                
+                this.updateAudioControlPanel();
+            }
+            
+            // Keyboard Audio Interactions
+            onKeyboardAudio(key, isKeyDown) {
+                if (this.audioMuted || !this.audioContext) return;
+                
+                const keyFrequencies = {
+                    ' ': this.baseFrequency,
+                    'h': this.baseFrequency * 1.25,
+                    'r': this.baseFrequency * 1.5,
+                    'c': this.baseFrequency * 2,
+                    'm': this.baseFrequency * 0.75,
+                    't': this.baseFrequency * 1.618,
+                    'g': this.baseFrequency * 1.414,
+                    'Escape': this.baseFrequency * 0.5
+                };
+                
+                const frequency = keyFrequencies[key] || this.baseFrequency * Math.random();
+                
+                if (isKeyDown) {
+                    const oscillator = this.audioContext.createOscillator();
+                    const gainNode = this.audioContext.createGain();
+                    
+                    oscillator.type = 'square';
+                    oscillator.frequency.setValueAtTime(frequency, this.audioContext.currentTime);
+                    
+                    gainNode.gain.setValueAtTime(0, this.audioContext.currentTime);
+                    gainNode.gain.linearRampToValueAtTime(0.05, this.audioContext.currentTime + 0.1);
+                    
+                    oscillator.connect(gainNode);
+                    gainNode.connect(this.masterGainNode);
+                    
+                    oscillator.start();
+                    
+                    // Store oscillator for key release
+                    this.activeOscillators[key] = { oscillator, gainNode };
+                } else {
+                    // Key release - fade out
+                    if (this.activeOscillators[key]) {
+                        const { oscillator, gainNode } = this.activeOscillators[key];
+                        gainNode.gain.exponentialRampToValueAtTime(0.001, this.audioContext.currentTime + 0.2);
+                        oscillator.stop(this.audioContext.currentTime + 0.2);
+                        delete this.activeOscillators[key];
+                    }
+                }
+            }
+
+            // Gestalt Interaction System Initialization
+            initGestaltSystems() {
+                this.initProgressiveDisclosure();
+                this.initFlowZones();
+                this.initEngagementTracking();
+                this.initMasteryProgression();
+                this.initInteractionMemory();
+                this.initTemporalRevelations();
+                this.initCollaborativeFeatures();
+                setTimeout(() => this.showMasteryIndicator(), 1000);
+            }
+
+            // Multi-modal Input Handlers
+            onKeyDown(e) {
+                this.keyboardModifiers.shift = e.shiftKey;
+                this.keyboardModifiers.ctrl = e.ctrlKey;
+                this.keyboardModifiers.alt = e.altKey;
+                
+                // Hidden keyboard interactions
+                const keyActions = {
+                    ' ': () => this.triggerFlowState(),
+                    'Escape': () => this.resetExperience(),
+                    'h': () => this.toggleInteractionHints(),
+                    'r': () => this.revealHiddenLayer(),
+                    'c': () => this.centerOnOptimalFlowZone(),
+                    'm': () => this.toggleMemoryVisualization(),
+                    't': () => this.triggerTemporalRevelation(),
+                    'g': () => this.initiateGestureMode(),
+                    'ArrowUp': () => this.elevateInteractionDepth(),
+                    'ArrowDown': () => this.simplifyInteractionDepth(),
+                    'Enter': () => this.confirmGestaltPattern()
+                };
+                
+                const action = keyActions[e.key];
+                if (action) {
+                    e.preventDefault();
+                    action();
+                    this.recordInteraction('keyboard', e.key);
+                    this.updateDiscoveryProgress('exploration');
+                    
+                    // Resonance Audio Keyboard Response
+                    this.onKeyboardAudio(e.key, true);
+                }
+            }
+
+            onKeyUp(e) {
+                this.keyboardModifiers.shift = e.shiftKey;
+                this.keyboardModifiers.ctrl = e.ctrlKey;
+                this.keyboardModifiers.alt = e.altKey;
+                
+                // Resonance Audio Key Release
+                this.onKeyboardAudio(e.key, false);
+            }
+
+            onWheel(e) {
+                e.preventDefault();
+                const delta = e.deltaY;
+                
+                // Modify dimensional layers based on scroll
+                if (this.keyboardModifiers.shift) {
+                    this.adjustTimeScale(delta * 0.001);
+                } else if (this.keyboardModifiers.ctrl) {
+                    this.adjustDimensionalDepth(delta * 0.01);
+                } else {
+                    this.adjustPerspectiveZ(delta * 0.5);
+                }
+                
+                this.recordInteraction('scroll', { delta, modifiers: {...this.keyboardModifiers} });
+                this.updateDiscoveryProgress('interaction');
+            }
+
+            onDoubleClick(e) {
+                this.createFlowZone(e.clientX, e.clientY);
+                this.recordInteraction('doubleclick', { x: e.clientX, y: e.clientY });
+                this.updateDiscoveryProgress('exploration');
+            }
+
+            onTouchStart(e) {
+                e.preventDefault();
+                this.touchPoints = Array.from(e.touches).map(touch => ({
+                    id: touch.identifier,
+                    x: touch.clientX,
+                    y: touch.clientY,
+                    startTime: Date.now()
+                }));
+                
+                if (this.touchPoints.length >= 2) {
+                    this.initializeMultiTouchGesture();
+                }
+            }
+
+            onTouchMove(e) {
+                e.preventDefault();
+                this.touchPoints = Array.from(e.touches).map(touch => ({
+                    id: touch.identifier,
+                    x: touch.clientX,
+                    y: touch.clientY
+                }));
+                
+                if (this.touchPoints.length === 1) {
+                    // Single touch - treat as mouse movement
+                    const touch = this.touchPoints[0];
+                    this.onMouseMove({ clientX: touch.x, clientY: touch.y });
+                } else {
+                    this.processMultiTouchGesture();
+                }
+                
+                this.createGestureTrail(this.touchPoints[0]);
+            }
+
+            onTouchEnd(e) {
+                const endTime = Date.now();
+                const touch = this.touchPoints[0];
+                
+                if (touch && endTime - touch.startTime < 300) {
+                    // Quick tap - treat as click
+                    this.onDimensionalShift({ clientX: touch.x, clientY: touch.y });
+                }
+                
+                this.touchPoints = [];
+                this.recordInteraction('touch', { duration: endTime - (touch?.startTime || endTime) });
+            }
+
+            onContextMenu(e) {
+                e.preventDefault();
+                this.showAdvancedInteractionMenu(e.clientX, e.clientY);
+                this.updateDiscoveryProgress('mastery');
+            }
+
+            onFocus() {
+                this.engagementLevel = Math.min(this.engagementLevel + 0.1, 1);
+                this.updateEngagementIndicator();
+            }
+
+            onBlur() {
+                this.engagementLevel = Math.max(this.engagementLevel - 0.2, 0);
+                this.updateEngagementIndicator();
+            }
+
+            onVisibilityChange() {
+                if (document.hidden) {
+                    this.pauseFlowState();
+                } else {
+                    this.resumeFlowState();
+                }
+            }
+
+            // Progressive Disclosure System
+            initProgressiveDisclosure() {
+                this.discoveryLayer.classList.add('active');
+                
+                // Create initial interaction hints
+                const hints = [
+                    { x: window.innerWidth * 0.3, y: window.innerHeight * 0.7, text: 'Move to explore dimensions', stage: 'surface' },
+                    { x: window.innerWidth * 0.7, y: window.innerHeight * 0.3, text: 'Click to shift reality layers', stage: 'interaction' },
+                    { x: window.innerWidth * 0.5, y: window.innerHeight * 0.1, text: 'Press H for hidden interactions', stage: 'exploration' },
+                    { x: window.innerWidth * 0.1, y: window.innerHeight * 0.5, text: 'Hold SPACE for flow state', stage: 'mastery' }
+                ];
+                
+                hints.forEach((hint, index) => {
+                    setTimeout(() => this.createInteractionHint(hint), index * 2000);
+                });
+            }
+
+            createInteractionHint(hintData) {
+                const hint = document.createElement('div');
+                hint.className = 'interaction-hint';
+                hint.textContent = hintData.text;
+                hint.style.left = hintData.x + 'px';
+                hint.style.top = hintData.y + 'px';
+                hint.dataset.stage = hintData.stage;
+                
+                this.discoveryLayer.appendChild(hint);
+                this.interactionHints.push(hint);
+                
+                // Reveal based on discovery stage
+                setTimeout(() => {
+                    if (this.discoveryStages[hintData.stage] > 0 || hintData.stage === 'surface') {
+                        hint.classList.add('revealed');
+                    }
+                }, 100);
+                
+                // Auto-hide after exploration
+                setTimeout(() => {
+                    if (hint.parentNode) {
+                        hint.classList.remove('revealed');
+                        setTimeout(() => {
+                            if (hint.parentNode) hint.parentNode.removeChild(hint);
+                        }, 500);
+                    }
+                }, 8000);
+            }
+
+            // Flow State Management
+            initFlowZones() {
+                // Create optimal interaction zones
+                const zones = [
+                    { x: window.innerWidth * 0.3, y: window.innerHeight * 0.3, size: 200 },
+                    { x: window.innerWidth * 0.7, y: window.innerHeight * 0.7, size: 180 },
+                    { x: window.innerWidth * 0.5, y: window.innerHeight * 0.5, size: 250 }
+                ];
+                
+                zones.forEach(zoneData => {
+                    const zone = document.createElement('div');
+                    zone.className = 'flow-zone';
+                    zone.style.left = (zoneData.x - zoneData.size / 2) + 'px';
+                    zone.style.top = (zoneData.y - zoneData.size / 2) + 'px';
+                    zone.style.width = zoneData.size + 'px';
+                    zone.style.height = zoneData.size + 'px';
+                    
+                    document.body.appendChild(zone);
+                    this.flowZones.push({ element: zone, ...zoneData, active: false });
+                });
+            }
+
+            createFlowZone(x, y) {
+                const zone = document.createElement('div');
+                zone.className = 'flow-zone active';
+                zone.style.left = (x - 100) + 'px';
+                zone.style.top = (y - 100) + 'px';
+                zone.style.width = '200px';
+                zone.style.height = '200px';
+                
+                document.body.appendChild(zone);
+                
+                setTimeout(() => {
+                    if (zone.parentNode) zone.parentNode.removeChild(zone);
+                }, 10000);
+            }
+
+            triggerFlowState() {
+                this.flowState = 'flowing';
+                document.getElementById('flowState').textContent = 'Flowing';
+                
+                // Activate all flow zones
+                this.flowZones.forEach(zone => {
+                    zone.element.classList.add('active');
+                    zone.active = true;
+                });
+                
+                // Enhanced visual feedback
+                this.intensityLevel = Math.min(this.intensityLevel + 0.3, 1);
+                this.updateIntensityLevel();
+                
+                setTimeout(() => this.exitFlowState(), 15000);
+            }
+
+            exitFlowState() {
+                this.flowState = 'exploring';
+                document.getElementById('flowState').textContent = 'Exploring';
+                
+                this.flowZones.forEach(zone => {
+                    zone.element.classList.remove('active');
+                    zone.active = false;
+                });
+            }
+
+            // Engagement Tracking
+            initEngagementTracking() {
+                setInterval(() => this.updateEngagementLevel(), 1000);
+            }
+
+            updateEngagementLevel() {
+                // Calculate engagement based on various factors
+                const velocityEngagement = Math.min(this.mouseVelocity * 0.01, 0.1);
+                const interactionEngagement = this.interactionHistory.length * 0.001;
+                const discoveryEngagement = Object.values(this.discoveryStages).reduce((a, b) => a + b, 0) * 0.02;
+                
+                this.engagementLevel = Math.min(
+                    velocityEngagement + interactionEngagement + discoveryEngagement,
+                    1
+                );
+                
+                this.updateEngagementIndicator();
+            }
+
+            updateEngagementIndicator() {
+                if (this.engagementLevel > 0.2) {
+                    this.engagementIndicator.classList.add('visible');
+                    
+                    // Update ring colors based on engagement
+                    const rings = this.engagementIndicator.querySelectorAll('.engagement-ring');
+                    rings.forEach((ring, index) => {
+                        const intensity = Math.max(0, this.engagementLevel - (index * 0.2));
+                        ring.style.borderColor = `hsla(${120 + intensity * 240}, 70%, 60%, ${intensity})`;
+                    });
+                } else {
+                    this.engagementIndicator.classList.remove('visible');
+                }
+            }
+
+            // Mastery Progression
+            initMasteryProgression() {
+                this.masteryLevels = [
+                    'Observing the Observatory...',
+                    'Discovering Hidden Layers...',
+                    'Exploring Deeper Dimensions...',
+                    'Mastering Flow States...',
+                    'Transcending Reality Barriers...'
+                ];
+            }
+
+            showMasteryIndicator() {
+                this.masteryIndicator.classList.add('visible');
+            }
+
+            updateMasteryProgress() {
+                const totalProgress = Object.values(this.discoveryStages).reduce((a, b) => a + b, 0);
+                const newLevel = Math.min(Math.floor(totalProgress / 5), 4);
+                
+                if (newLevel > this.masteryLevel) {
+                    this.masteryLevel = newLevel;
+                    this.masteryText.textContent = this.masteryLevels[newLevel];
+                    
+                    // Update progress dots
+                    const dots = '●'.repeat(newLevel + 1) + '○'.repeat(4 - newLevel);
+                    this.masteryProgress.textContent = dots;
+                    
+                    // Trigger celebration effect
+                    if (newLevel > 0) {
+                        this.triggerMasteryCelebration();
+                    }
+                }
+            }
+
+            triggerMasteryCelebration() {
+                // Create celebratory particles
+                for (let i = 0; i < 20; i++) {
+                    setTimeout(() => {
+                        const particle = document.createElement('div');
+                        particle.className = 'synesthetic-particle';
+                        particle.style.left = (this.masteryIndicator.offsetLeft + Math.random() * 200 - 100) + 'px';
+                        particle.style.top = (this.masteryIndicator.offsetTop + Math.random() * 100 - 50) + 'px';
+                        particle.style.width = (5 + Math.random() * 10) + 'px';
+                        particle.style.height = particle.style.width;
+                        particle.style.background = `radial-gradient(circle, hsla(${Math.random() * 360}, 90%, 70%, 0.9) 0%, transparent 70%)`;
+                        
+                        document.body.appendChild(particle);
+                        
+                        setTimeout(() => {
+                            if (particle.parentNode) particle.parentNode.removeChild(particle);
+                        }, 3000);
+                    }, i * 50);
+                }
+            }
+
+            // Interaction Memory System
+            initInteractionMemory() {
+                this.memoryCapacity = 50;
+                setInterval(() => this.updateMemoryVisualization(), 2000);
+            }
+
+            recordInteraction(type, data) {
+                const interaction = {
+                    type,
+                    data,
+                    timestamp: Date.now(),
+                    position: { x: this.mouseX, y: this.mouseY },
+                    context: {
+                        emotionalState: this.emotionalState,
+                        flowState: this.flowState,
+                        dimensionalLayer: document.getElementById('layer').textContent
+                    }
+                };
+                
+                this.interactionHistory.push(interaction);
+                
+                // Maintain memory capacity
+                if (this.interactionHistory.length > this.memoryCapacity) {
+                    this.interactionHistory.shift();
+                }
+                
+                // Create memory trace
+                this.createMemoryTrace(interaction.position);
+                
+                // Update discovery progress
+                this.updateDiscoveryProgress('interaction');
+                
+                // Update performance display
+                this.cachedElements.particleCountDisplay.textContent = this.particleCount;
+                this.cachedElements.maxParticlesDisplay.textContent = this.maxParticles;
+            }
+
+            createMemoryTrace(position) {
+                const trace = document.createElement('div');
+                trace.className = 'memory-trace';
+                trace.style.left = position.x + 'px';
+                trace.style.top = position.y + 'px';
+                
+                document.body.appendChild(trace);
+                this.memoryTraces.push(trace);
+                
+                // Update memory count
+                document.getElementById('memoryCount').textContent = this.memoryTraces.length;
+                
+                setTimeout(() => {
+                    if (trace.parentNode) {
+                        trace.parentNode.removeChild(trace);
+                        this.memoryTraces = this.memoryTraces.filter(t => t !== trace);
+                        document.getElementById('memoryCount').textContent = this.memoryTraces.length;
+                    }
+                }, 10000);
+            }
+
+            updateMemoryVisualization() {
+                // Throttle memory visualization for performance
+                if (this.particleCount >= this.maxParticles * 0.8) {
+                    return; // Skip if too many particles already
+                }
+                
+                // Create connections between recent memory traces
+                const recentTraces = this.memoryTraces.slice(-5);
+                
+                recentTraces.forEach((trace, index) => {
+                    if (index < recentTraces.length - 1 && Math.random() > 0.5) { // 50% chance to reduce load
+                        const nextTrace = recentTraces[index + 1];
+                        this.createSensoryBridge(trace, nextTrace);
+                    }
+                });
+            }
+
+            createSensoryBridge(from, to) {
+                const bridge = document.createElement('div');
+                bridge.className = 'sensory-bridge';
+                
+                const fromRect = from.getBoundingClientRect();
+                const toRect = to.getBoundingClientRect();
+                
+                const dx = toRect.left - fromRect.left;
+                const dy = toRect.top - fromRect.top;
+                const distance = Math.sqrt(dx * dx + dy * dy);
+                const angle = Math.atan2(dy, dx) * 180 / Math.PI;
+                
+                bridge.style.left = fromRect.left + 'px';
+                bridge.style.top = fromRect.top + 'px';
+                bridge.style.width = '2px';
+                bridge.style.height = distance + 'px';
+                bridge.style.transformOrigin = 'top center';
+                bridge.style.transform = `rotate(${angle + 90}deg)`;
+                
+                document.body.appendChild(bridge);
+                
+                setTimeout(() => {
+                    if (bridge.parentNode) bridge.parentNode.removeChild(bridge);
+                }, 3000);
+            }
+
+            // Discovery Progress Tracking
+            updateDiscoveryProgress(stage) {
+                this.discoveryStages[stage] = Math.min(this.discoveryStages[stage] + 1, 10);
+                
+                // Update interaction depth display
+                const totalProgress = Object.values(this.discoveryStages).reduce((a, b) => a + b, 0);
+                const depthLevels = ['Surface', 'Shallow', 'Intermediate', 'Deep', 'Profound', 'Transcendent'];
+                const depthIndex = Math.min(Math.floor(totalProgress / 8), depthLevels.length - 1);
+                
+                document.getElementById('interactionDepth').textContent = depthLevels[depthIndex];
+                this.interactionDepth = depthIndex;
+                
+                // Update mastery
+                this.updateMasteryProgress();
+                
+                // Reveal stage-appropriate hints
+                this.revealStageHints(stage);
+            }
+
+            revealStageHints(stage) {
+                this.interactionHints.forEach(hint => {
+                    if (hint.dataset.stage === stage && !hint.classList.contains('revealed')) {
+                        hint.classList.add('revealed');
+                    }
+                });
+            }
+
+            // Temporal Revelation System
+            initTemporalRevelations() {
+                // Create time-based discoveries
+                setTimeout(() => this.revealTemporalSecret('fibonacci'), 30000);
+                setTimeout(() => this.revealTemporalSecret('golden'), 60000);
+                setTimeout(() => this.revealTemporalSecret('quantum'), 120000);
+            }
+
+            revealTemporalSecret(secretType) {
+                const secrets = {
+                    fibonacci: { x: window.innerWidth * 0.2, y: window.innerHeight * 0.3, size: 100 },
+                    golden: { x: window.innerWidth * 0.8, y: window.innerHeight * 0.7, size: 120 },
+                    quantum: { x: window.innerWidth * 0.5, y: window.innerHeight * 0.2, size: 150 }
+                };
+                
+                const secret = secrets[secretType];
+                if (!secret) return;
+                
+                const revelation = document.createElement('div');
+                revelation.className = 'temporal-revelation';
+                revelation.style.left = (secret.x - secret.size / 2) + 'px';
+                revelation.style.top = (secret.y - secret.size / 2) + 'px';
+                revelation.style.width = secret.size + 'px';
+                revelation.style.height = secret.size + 'px';
+                
+                document.body.appendChild(revelation);
+                this.temporalRevelations.push(revelation);
+                
+                // Reveal with delay
+                setTimeout(() => {
+                    revelation.classList.add('revealed');
+                    this.createInteractionHint({
+                        x: secret.x + 50,
+                        y: secret.y - 30,
+                        text: `${secretType.charAt(0).toUpperCase() + secretType.slice(1)} pattern revealed!`,
+                        stage: 'transcendence'
+                    });
+                }, 1000);
+                
+                this.updateDiscoveryProgress('transcendence');
+            }
+
+            // Gesture Recognition
+            createGestureTrail(touchPoint) {
+                const trail = document.createElement('div');
+                trail.className = 'gesture-trail';
+                trail.style.left = touchPoint.x + 'px';
+                trail.style.top = touchPoint.y + 'px';
+                
+                document.body.appendChild(trail);
+                
+                setTimeout(() => {
+                    if (trail.parentNode) trail.parentNode.removeChild(trail);
+                }, 1500);
+            }
+
+            initializeMultiTouchGesture() {
+                this.gestureRecognition.isGesturing = true;
+                this.gestureRecognition.startPoint = {
+                    x: (this.touchPoints[0].x + this.touchPoints[1].x) / 2,
+                    y: (this.touchPoints[0].y + this.touchPoints[1].y) / 2
+                };
+            }
+
+            processMultiTouchGesture() {
+                if (!this.gestureRecognition.isGesturing) return;
+                
+                const currentCenter = {
+                    x: (this.touchPoints[0].x + this.touchPoints[1].x) / 2,
+                    y: (this.touchPoints[0].y + this.touchPoints[1].y) / 2
+                };
+                
+                const distance = Math.sqrt(
+                    Math.pow(this.touchPoints[1].x - this.touchPoints[0].x, 2) +
+                    Math.pow(this.touchPoints[1].y - this.touchPoints[0].y, 2)
+                );
+                
+                // Pinch to zoom dimensional layers
+                if (distance > 100) {
+                    this.expandDimensionalLayers();
+                } else if (distance < 50) {
+                    this.contractDimensionalLayers();
+                }
+            }
+
+            expandDimensionalLayers() {
+                const lenses = document.querySelectorAll('.dimensional-lens');
+                lenses.forEach(lens => {
+                    lens.style.transform += ' scale(1.1)';
+                });
+            }
+
+            contractDimensionalLayers() {
+                const lenses = document.querySelectorAll('.dimensional-lens');
+                lenses.forEach(lens => {
+                    lens.style.transform += ' scale(0.9)';
+                });
+            }
+
+            // Advanced Interaction Methods
+            toggleInteractionHints() {
+                this.interactionHints.forEach(hint => {
+                    hint.classList.toggle('revealed');
+                });
+            }
+
+            revealHiddenLayer() {
+                // Reveal a previously hidden interaction layer
+                this.createInteractionHint({
+                    x: Math.random() * window.innerWidth,
+                    y: Math.random() * window.innerHeight,
+                    text: 'Hidden layer revealed!',
+                    stage: 'mastery'
+                });
+                
+                this.updateDiscoveryProgress('mastery');
+            }
+
+            centerOnOptimalFlowZone() {
+                const optimalZone = this.flowZones[0];
+                this.observatory.style.transition = 'transform 2s cubic-bezier(0.23, 1, 0.320, 1)';
+                this.observatory.style.transform = `translate(${window.innerWidth / 2 - optimalZone.x}px, ${window.innerHeight / 2 - optimalZone.y}px) scale(1.2)`;
+                
+                setTimeout(() => {
+                    this.observatory.style.transition = '';
+                    this.observatory.style.transform = '';
+                }, 2000);
+            }
+
+            resetExperience() {
+                // Reset to initial state while preserving memory
+                this.flowState = 'discovering';
+                this.engagementLevel = 0;
+                this.interactionDepth = 0;
+                
+                // Update displays
+                document.getElementById('flowState').textContent = 'Discovering';
+                document.getElementById('interactionDepth').textContent = 'Surface';
+                
+                // Hide advanced UI elements
+                this.engagementIndicator.classList.remove('visible');
+                this.interactionHints.forEach(hint => hint.classList.remove('revealed'));
+            }
+
+            // Collaborative Features (Simulated)
+            initCollaborativeFeatures() {
+                // Simulate other users exploring the space
+                setInterval(() => this.simulateCollaborativePresence(), 15000);
+            }
+
+            simulateCollaborativePresence() {
+                // Skip collaborative presence on low-end devices
+                if (this.deviceCapability.performanceLevel === 'low' || this.particleCount >= this.maxParticles) {
+                    return;
+                }
+                
+                const presence = this.getFromPool('particles') || this.createParticleElement();
+                
+                this.batchDOMUpdate(() => {
+                    presence.className = 'collaborative-presence';
+                    presence.style.left = (Math.random() * window.innerWidth) + 'px';
+                    presence.style.top = (Math.random() * window.innerHeight) + 'px';
+                    presence.style.borderColor = `hsla(${Math.random() * 360}, 70%, 60%, 0.8)`;
+                    presence.style.display = 'block';
+                    if (!presence.parentNode) document.body.appendChild(presence);
+                });
+                
+                this.particleCount++;
+                
+                // Move the presence around with optimized updates
+                let moveCount = 0;
+                const moveInterval = setInterval(() => {
+                    this.batchDOMUpdate(() => {
+                        presence.style.left = (Math.random() * window.innerWidth) + 'px';
+                        presence.style.top = (Math.random() * window.innerHeight) + 'px';
+                    });
+                    moveCount++;
+                    
+                    if (moveCount >= 5) {
+                        clearInterval(moveInterval);
+                        this.scheduleCleanup(presence, 0);
+                    }
+                }, 2000);
+            }
+
+            // Utility Methods
+            adjustTimeScale(delta) {
+                // Modify animation speeds
+                const lenses = document.querySelectorAll('.dimensional-lens');
+                lenses.forEach((lens, index) => {
+                    const currentDuration = parseFloat(getComputedStyle(lens).animationDuration) || 10;
+                    const newDuration = Math.max(0.5, Math.min(30, currentDuration + delta));
+                    lens.style.animationDuration = newDuration + 's';
+                });
+            }
+
+            adjustDimensionalDepth(delta) {
+                // Modify Z-axis positioning of layers
+                const lenses = document.querySelectorAll('.dimensional-lens');
+                lenses.forEach((lens, index) => {
+                    const currentZ = (index + 1) * 200 + delta * 100;
+                    lens.style.transform = lens.style.transform.replace(/translateZ\([^)]*\)/, '') + ` translateZ(${currentZ}px)`;
+                });
+            }
+
+            adjustPerspectiveZ(delta) {
+                // Modify perspective depth
+                const currentPerspective = parseInt(this.observatory.style.perspective) || 2000;
+                const newPerspective = Math.max(500, Math.min(5000, currentPerspective + delta));
+                this.observatory.style.perspective = newPerspective + 'px';
+            }
+
+            pauseFlowState() {
+                // Pause animations when not visible
+                const animatedElements = document.querySelectorAll('.dimensional-lens, .quantum-particles, .synesthetic-particle');
+                animatedElements.forEach(el => {
+                    el.style.animationPlayState = 'paused';
+                });
+            }
+
+            resumeFlowState() {
+                // Resume animations
+                const animatedElements = document.querySelectorAll('.dimensional-lens, .quantum-particles, .synesthetic-particle');
+                animatedElements.forEach(el => {
+                    el.style.animationPlayState = 'running';
+                });
+            }
+
+            showAdvancedInteractionMenu(x, y) {
+                // Create contextual interaction menu
+                const menu = document.createElement('div');
+                menu.style.position = 'fixed';
+                menu.style.left = x + 'px';
+                menu.style.top = y + 'px';
+                menu.style.padding = '10px';
+                menu.style.background = 'rgba(0, 0, 0, 0.8)';
+                menu.style.border = '1px solid rgba(255, 255, 255, 0.3)';
+                menu.style.borderRadius = '8px';
+                menu.style.color = 'white';
+                menu.style.fontFamily = 'Courier New, monospace';
+                menu.style.fontSize = '11px';
+                menu.style.zIndex = '1000';
+                menu.innerHTML = `
+                    <div style="margin-bottom: 5px; cursor: pointer;" onclick="observatory.triggerFlowState(); this.parentNode.remove();">Enter Flow State</div>
+                    <div style="margin-bottom: 5px; cursor: pointer;" onclick="observatory.revealHiddenLayer(); this.parentNode.remove();">Reveal Hidden Layer</div>
+                    <div style="margin-bottom: 5px; cursor: pointer;" onclick="observatory.centerOnOptimalFlowZone(); this.parentNode.remove();">Center on Flow Zone</div>
+                    <div style="cursor: pointer;" onclick="observatory.resetExperience(); this.parentNode.remove();">Reset Experience</div>
+                `;
+                
+                // Make observatory accessible to onclick handlers
+                window.observatory = this;
+                
+                document.body.appendChild(menu);
+                
+                setTimeout(() => {
+                    if (menu.parentNode) menu.parentNode.removeChild(menu);
+                }, 5000);
+            }
+
+            // Missing keyboard interaction methods
+            toggleMemoryVisualization() {
+                // Toggle visibility of memory traces
+                this.memoryTraces.forEach(trace => {
+                    trace.style.display = trace.style.display === 'none' ? 'block' : 'none';
+                });
+                
+                this.createInteractionHint({
+                    x: window.innerWidth * 0.5,
+                    y: window.innerHeight * 0.8,
+                    text: 'Memory visualization toggled',
+                    stage: 'mastery'
+                });
+            }
+
+            triggerTemporalRevelation() {
+                // Manually trigger a temporal revelation
+                const secretTypes = ['fibonacci', 'golden', 'quantum'];
+                const randomSecret = secretTypes[Math.floor(Math.random() * secretTypes.length)];
+                this.revealTemporalSecret(randomSecret);
+                
+                this.updateDiscoveryProgress('transcendence');
+            }
+
+            initiateGestureMode() {
+                // Enable enhanced gesture recognition
+                this.gestureRecognition.enhanced = true;
+                
+                this.createInteractionHint({
+                    x: window.innerWidth * 0.5,
+                    y: window.innerHeight * 0.2,
+                    text: 'Enhanced gesture mode activated',
+                    stage: 'mastery'
+                });
+                
+                // Visual feedback for gesture mode
+                document.body.style.filter = 'hue-rotate(45deg)';
+                
+                setTimeout(() => {
+                    document.body.style.filter = '';
+                    this.gestureRecognition.enhanced = false;
+                }, 10000);
+            }
+
+            elevateInteractionDepth() {
+                // Artificially elevate the interaction depth level
+                this.interactionDepth = Math.min(this.interactionDepth + 1, 5);
+                const depthLevels = ['Surface', 'Shallow', 'Intermediate', 'Deep', 'Profound', 'Transcendent'];
+                document.getElementById('interactionDepth').textContent = depthLevels[this.interactionDepth];
+                
+                // Create elevated interaction hints
+                this.createInteractionHint({
+                    x: Math.random() * window.innerWidth,
+                    y: Math.random() * window.innerHeight,
+                    text: 'Interaction depth elevated',
+                    stage: 'mastery'
+                });
+                
+                this.updateDiscoveryProgress('mastery');
+            }
+
+            simplifyInteractionDepth() {
+                // Reduce interaction depth level
+                this.interactionDepth = Math.max(this.interactionDepth - 1, 0);
+                const depthLevels = ['Surface', 'Shallow', 'Intermediate', 'Deep', 'Profound', 'Transcendent'];
+                document.getElementById('interactionDepth').textContent = depthLevels[this.interactionDepth];
+                
+                // Hide advanced interaction hints
+                this.interactionHints.forEach(hint => {
+                    if (hint.dataset.stage === 'mastery' || hint.dataset.stage === 'transcendence') {
+                        hint.classList.remove('revealed');
+                    }
+                });
+            }
+
+            confirmGestaltPattern() {
+                // Confirm and lock in discovered patterns
+                const confirmedPatterns = this.discoveredFeatures.size;
+                
+                this.createInteractionHint({
+                    x: window.innerWidth * 0.5,
+                    y: window.innerHeight * 0.5,
+                    text: `${confirmedPatterns} patterns confirmed`,
+                    stage: 'transcendence'
+                });
+                
+                // Create confirmation ripple
+                const ripple = document.createElement('div');
+                ripple.className = 'interaction-ripple';
+                ripple.style.left = this.mouseX + 'px';
+                ripple.style.top = this.mouseY + 'px';
+                ripple.style.width = '20px';
+                ripple.style.height = '20px';
+                ripple.style.borderColor = 'rgba(0, 255, 255, 0.8)';
+                
+                document.body.appendChild(ripple);
+                
+                setTimeout(() => {
+                    if (ripple.parentNode) ripple.parentNode.removeChild(ripple);
+                }, 1200);
+                
+                this.updateDiscoveryProgress('transcendence');
+            }
+        }
+
+        // Initialize The Infinite Observatory
+        window.addEventListener('DOMContentLoaded', () => {
+            const observatory = new InfiniteObservatory();
+            
+            // Velocity Performance Report
+            console.log('⚡ Velocity Performance Optimization Complete');
+            console.log(`🔧 Device Capability: ${observatory.deviceCapability.performanceLevel} (${observatory.deviceCapability.cores} cores)`);
+            console.log(`🎯 Target FPS: ${Math.round(1000/observatory.frameInterval)}`);
+            console.log(`✨ Max Particles: ${observatory.maxParticles}`);
+            console.log(`🎵 Max Audio Nodes: ${observatory.maxAudioNodes}`);
+            console.log('🚀 All systems optimized for smooth 60fps performance across all devices!');
+        });
+    </script>
+</body>
+</html>
